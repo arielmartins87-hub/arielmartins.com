@@ -421,7 +421,7 @@ ${hreflangs}
   '@type': 'ProfessionalService',
   name: 'Ariel Martins — ' + d.role,
   url: url(lang),
-  image: SITE + '/og-image.png',
+  image: SITE + '/og-image.png?v=2',
   email: CONTACT_EMAIL,
   description: m.description,
   inLanguage: lang,
@@ -439,7 +439,7 @@ ${hreflangs}
 ${altLocales}
 <meta property="og:title" content="${escAttr(ogTitle)}">
 <meta property="og:description" content="${escAttr(d.sub)}">
-<meta property="og:image" content="${SITE}/og-image.png">
+<meta property="og:image" content="${SITE}/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${escAttr(ogTitle)}">
@@ -447,7 +447,7 @@ ${altLocales}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${escAttr(ogTitle)}">
 <meta name="twitter:description" content="${escAttr(d.sub)}">
-<meta name="twitter:image" content="${SITE}/og-image.png">
+<meta name="twitter:image" content="${SITE}/og-image.png?v=2">
 <meta name="twitter:image:alt" content="${escAttr(ogTitle)}">
 
 <link rel="preload" href="/fonts/sourceserif4-latin-3084ac.woff2" as="font" type="font/woff2" crossorigin>
