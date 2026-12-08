@@ -730,6 +730,65 @@ ${navCss}
 `;
 }
 
+// Página 404 única, com links para as cinco versões do site.
+const NOT_FOUND = {
+  en: ['Page not found', 'Home'], de: ['Seite nicht gefunden', 'Startseite'],
+  fr: ['Page introuvable', 'Accueil'], es: ['Página no encontrada', 'Inicio'],
+  pt: ['Página não encontrada', 'Início'],
+};
+function notFoundPage() {
+  const d = DATA.en;
+  const links = ORDER.map(l => `<a class="back" href="${l === 'en' ? '/' : '/' + META[l].path}" hreflang="${l}" lang="${l === 'pt' ? 'pt-BR' : l}">${esc(NOT_FOUND[l][1])} (${LABEL[l]})</a>`).join('\n    ');
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Ariel Martins</title>
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+${FONT_CSS}
+${baseCss.trimEnd()}
+${navCss}
+  .thanks .langs404 { display: flex; gap: 10px 18px; flex-wrap: wrap; justify-content: center; }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand-row" href="/" style="text-decoration: none; color: inherit;">
+    ${BRAND_MARK}
+    <div class="brand">
+      <div class="name serif">Ariel Martins</div>
+      <div class="role">${esc(d.role)}</div>
+    </div>
+  </a>
+</header>
+
+<main>
+<section class="thanks">
+  <h1 class="serif">404</h1>
+  <p>${ORDER.map(l => `<span lang="${l === 'pt' ? 'pt-BR' : l}">${esc(NOT_FOUND[l][0])}</span>`).join(' · ')}</p>
+  <div class="langs404">
+    ${links}
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="contact">
+    <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>
+    <a href="${LINKEDIN_URL}" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</footer>
+
+</body>
+</html>
+`;
+}
+
 function sitemap() {
   const today = new Date().toISOString().slice(0, 10);
   const entries = ORDER.map(lang => {
@@ -778,6 +837,7 @@ for (const lang of ORDER) {
 console.log('\nGA4:', GA4_ID || '(não configurado — sem banner e sem tag)');
 
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap());
+fs.writeFileSync(path.join(OUT, '404.html'), notFoundPage());
 fs.writeFileSync(path.join(OUT, 'robots.txt'),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 

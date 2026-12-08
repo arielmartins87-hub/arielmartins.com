@@ -1,4 +1,6 @@
 # Netlify gera o site a cada push no branch main.
+# Atenção: no plano gratuito cada publicação em produção gasta 15 dos 300 créditos do mês.
+# Juntar mudanças num só push; acabando os créditos, o site sai do ar até o mês virar.
 [build]
   command = "node build.js"
   publish = "dist"
@@ -8,3 +10,42 @@
   # Versão aprovada em 08/12/2026: layout A híbrido, com o texto "ex-Delegado".
   FORMER = "1"
   HYBRID = "1"
+
+# O endereço técnico do Netlify leva para o domínio oficial (evita conteúdo duplicado no Google).
+[[redirects]]
+  from = "https://fascinating-platypus-78058f.netlify.app/*"
+  to = "https://arielmartins.com/:splat"
+  status = 301
+  force = true
+
+# Cabeçalhos de segurança para todas as páginas.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+
+# Cache longo: as fontes têm nome com hash e nunca mudam.
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Imagens: uma semana (ao trocar a og-image, subir o ?v= no HTML).
+[[headers]]
+  for = "/*.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/favicon.ico"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
