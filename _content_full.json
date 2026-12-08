@@ -1,0 +1,436 @@
+{
+ "ICONS": [
+  "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3v18M7 21h10M5 7l3.5-1.2L12 7M19 7l-3.5-1.2L12 7M5 7l-2.5 5a2.8 2.8 0 0 0 5 0L5 7ZM19 7l-2.5 5a2.8 2.8 0 0 0 5 0L19 7Z\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3Z\" stroke-linejoin=\"round\"/><path d=\"M9 12l2 2 4-4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "<svg viewBox=\"0 0 24 24\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.3 15.3 21 21M8 10.5h5M10.5 8v5\" stroke-linecap=\"round\"/></svg>",
+  "<svg viewBox=\"0 0 24 24\"><path d=\"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.4\"/></svg>",
+  "<svg viewBox=\"0 0 24 24\"><path d=\"M4 21V8l8-4 8 4v13\" stroke-linejoin=\"round\"/><path d=\"M9 21v-6h6v6M4 21h16\" stroke-linecap=\"round\"/></svg>"
+ ],
+ "DATA": {
+  "en": {
+   "role": "Brazil Due Diligence & Field Intelligence",
+   "credential": "Over 12 years coordinating highly complex public-sector investigations into a wide range of fraud schemes as a Delegado de Polícia (~ Police Chief) in Brazil, along with a law degree, postgraduate studies in Criminal Law and Criminal Procedure, and broad expertise in due diligence, compliance, and multi-jurisdictional legislation.",
+   "headline": "Who is actually on the other side of the contract?",
+   "sub": "Due diligence and on-the-ground verification for companies worldwide doing business in Brazil: distributors, suppliers, local partners, acquisition targets and key hires.",
+   "whatIdo": "Before you sign with a Brazilian counterparty, I find out who really owns and runs it, which lawsuits and sanctions actually matter, what its reputation in the market is, and whether its operation exists as described. I deliver ownership and related-party mapping, litigation triage, sanctions and public-records screening, digital open-source intelligence, discreet source inquiries and on-site verification anywhere in Brazil, reported in English or Spanish, with every source documented.",
+   "diffs": [
+    {
+     "t": "Legal background",
+     "b": "Law degree, with postgraduate studies in Criminal Law and Criminal Procedure."
+    },
+    {
+     "t": "Real investigative experience",
+     "b": "Countless hands-on investigations, with specialized training at the Police Academy covering in-person and digital fraud — not routine document checking."
+    },
+    {
+     "t": "Digital investigative intelligence",
+     "b": "Structured open-source research, public registries and licensed commercial databases, supported by forensic and advanced analytics software."
+    },
+    {
+     "t": "On-the-ground availability",
+     "b": "Field verification, counterparty meetings, and on-site audits when the case requires it."
+    },
+    {
+     "t": "Based in Brasília",
+     "b": "Close to Brazil's higher courts, federal regulators and audit bodies, with nationwide coverage and availability to travel."
+    }
+   ],
+   "languagesLine": "Fluent in Portuguese, English, and Spanish — German and French in active development.",
+   "locationLine": "Based in Brasília, available for on-site work anywhere in Brazil and abroad.",
+   "cta": "If your company is about to sign with a Brazilian partner and needs certainty about who is on the other side of the table, let's talk.",
+   "contactLabel": "Get in touch",
+   "casesTitle": "Case Studies",
+   "casesSubtitle": "Illustrative scenarios showing how due diligence and compliance work uncovers risk across jurisdictions and deal types.",
+   "redFlagLabel": "Red flag:",
+   "actionLabel": "Action:",
+   "resultLabel": "Result:",
+   "cases": [
+    {
+     "route": "France → Brazil",
+     "date": "",
+     "title": "Parallel resale and commercial fraud",
+     "intro": "A French manufacturer of cosmetics and personal-care products had operated in Brazil for several years exclusively through a distributor, who also acted as its importer, but began investigating the relationship after noticing a decline in the average price charged in the Brazilian market and customer complaints about products purchased outside authorized channels.",
+     "redFlag": "Analysis of the distributor's electronic tax invoices (NF-e, Brazil's mandatory e-invoicing system) and inventory records, obtained under the contract's audit clause and compared against the volume actually shipped by the factory, revealed a systematic discrepancy: a significant share of stock was being funneled to unauthorized wholesalers, outside the contractually defined pricing and territory policy, through sales made without issuing an invoice and invoices issued by interposed companies, so as to disguise the channel diversion.",
+     "action": "Cross-referencing these documents with the sales reports supplied by the distributor itself, and validating the NF-e invoice keys through the public lookup portal, made it possible to reconstruct the actual distribution chain and quantify the diverted volume over twelve months. Because the contract designated Paris as the forum, the damages claim proceeded in France, and the Brazilian side of the matter required trips to Brasília for reasons that could only be handled there. The first was liaising with the Ministry of Justice's Department of Asset Recovery and International Legal Cooperation (DRCI) on the French court's request for judicial cooperation to gather evidence in Brazil. The second was the petition to recognize the foreign judgment before the Superior Court of Justice (STJ) — Brazil's highest court for non-constitutional matters — handled by a partner attorney duly licensed with the Brazilian Bar (OAB), since this is a matter reserved to licensed lawyers; the consultancy's role there was limited to accompanying him. While in the capital, further steps were taken with Brazil's health regulator (Anvisa), to verify ownership of the products' sanitary registrations — all held in the distributor's name as importer and local registration holder, with no contract clause guaranteeing their transfer — with the federal tax authority (Receita Federal), to file a notice of irregularity over the concealed transactions, with parallel notice to the state tax authority of the distributor's home state, which has jurisdiction over the state VAT (ICMS), and at the consular section of the French Embassy, where the manufacturer's legal representative, visiting Brazil, executed the power of attorney for the proceeding under way in France.",
+     "result": "The distribution agreement was terminated on documented contractual grounds, preventing its automatic renewal the following quarter. Transferring the sanitary registrations to the new importer designated by the manufacturer was negotiated as a condition of the termination, removing the risk of a disruption to sales in the country, and the petition to recognize the French judgment was filed with the STJ — an indispensable step for enforcing it in Brazil. The manufacturer then structured a new distribution model with periodic audit clauses, mandatory tax traceability, and a guaranteed transfer of sanitary registrations in the event of termination."
+    },
+    {
+     "route": "Germany → Brazil",
+     "date": "",
+     "title": "Conflict of interest in a public tender",
+     "intro": "A German medical-equipment manufacturer was evaluating hiring a local sales representative to enable its participation in state-level public tenders in Brazil. The proposed representative had an excellent track record with government agencies and promised a fast qualification process.",
+     "redFlag": "Due diligence found that a former partner of the representative firm — removed from its ownership structure only weeks before negotiations began — had, less than eighteen months earlier, held a leadership position in a state health department directly responsible for procurement — a connection not volunteered during negotiations. Although no formal quarantine-period rule was breached, the conflict-of-interest risk was clear. It also emerged that the firm had won an earlier tender that was later annulled over indications the bidding process had been steered in its favor.",
+     "action": "The corporate mapping and the review of past ties to government were cross-checked against state quarantine and conflict-of-interest rules and against the third-party diligence standards under Decree 11,129/2022 (art. 57), which implements Brazil's Anti-Corruption Law (Law 12,846/2013), and under the U.S. Foreign Corrupt Practices Act (FCPA), the latter applicable to the German parent company due to its listing on a U.S. stock exchange. The document review was supplemented by on-the-ground diligence: visits to the representative's registered and operating addresses, interviews with suppliers and former staff, and an in-person check, at the commercial registry and notary offices, of the timeline of changes to the company's ownership — which confirmed that, despite formally leaving the ownership structure, the former public official remained in effective control of the company.",
+     "result": "The client decided not to proceed with the representation agreement as originally proposed, redesigning its market-entry model around a partner with no recent ties to the public sector and subjecting the new arrangement to a third-party compliance program with reinforced anti-corruption clauses."
+    },
+    {
+     "route": "United Kingdom → Chile",
+     "date": "",
+     "title": "Concealed politically exposed person",
+     "intro": "A British fund was structuring a minority acquisition in a Chilean logistics-infrastructure company. In the corporate documents provided, the counterparty appeared as a family holding company with no mention of any public office.",
+     "redFlag": "Cross-referencing the holding company's ownership chain against politically exposed persons (PEP) lists and international sanctions lists revealed that one of the beneficial owners, though not listed as a formal director, was married to a former cabinet minister — who had left office less than a year earlier — whose portfolio was tied to regulating the very infrastructure sector in which the target company operated: an overlap of interests not disclosed in the initial documentation.",
+     "action": "Beneficial-ownership (UBO) analysis was extended beyond the first corporate tier to include family and financial ties, in line with the enhanced due diligence required for PEPs, their family members, and known close associates under the Money Laundering Regulations 2017 (regulation 35), which apply to the fund's manager, and with the 'adequate procedures' defense under section 7 of the UK Bribery Act.",
+     "result": "The deal went ahead, but was renegotiated to include specific representations and warranties on PEP status, ongoing monitoring mechanisms, and an independent audit channel over the company's future dealings with the sector's regulators."
+    },
+    {
+     "route": "United States → Paraguay",
+     "date": "",
+     "title": "Cascading corporate structures",
+     "intro": "A U.S. agricultural-equipment manufacturer was negotiating an exclusive distribution agreement, with credit-backed term sales, with a Paraguayan trading company serving three countries in the region. Before signing, it commissioned due diligence on the counterparty.",
+     "redFlag": "The corporate review found that the trading company was controlled through a chain of four shell companies registered in the names of nominees, with no employees or declared real operations — a classic pattern for concealing beneficial ownership. The registered address of these shell companies matched that of an accounting office that also served forty other companies with no apparent activity.",
+     "action": "Corporate data was cross-checked against public records in Paraguay and Brazil, identifying the real party in control behind the chain — a Brazilian businessman, a former partner in a competing company, previously prosecuted in Brazil for illegal currency evasion — and a risk report was prepared recommending renegotiation of the contract.",
+     "result": "The client renegotiated the contract, conditioning its effectiveness on verification of the trading company's ownership structure and beneficial owner, and cut the credit line initially planned by 70%, limiting exposure to a high-risk commercial partner."
+    },
+    {
+     "route": "Spain → Brazil",
+     "date": "",
+     "title": "Overinvoicing in a foreign-trade operation",
+     "intro": "A well-established Spanish manufacturer of industrial machinery and components was evaluating a joint venture with a Brazilian importer to import and distribute part of its product line in Brazil. The local partner's financial statements showed operating margins that were unusually low for the sector.",
+     "redFlag": "Comparing the values recorded in the import declarations (DI, and DUIMP for more recent operations) that the partner itself had provided during negotiations against international reference prices for equivalent products revealed a recurring pattern of overinvoicing in the importer's dealings with suppliers in a third jurisdiction — consistent with trade-based money laundering rather than simple operational inefficiency.",
+     "action": "The customs data the partner had provided was cross-checked against aggregated statistics from Brazil's Comex Stat, against mirror export statistics from the suppliers' jurisdiction, against international reference-price databases, and against the corporate history of the foreign suppliers involved, mapping possible undisclosed ties between importer and supplier.",
+     "result": "The joint venture was abandoned before signing, and the Spanish company opted for an alternative market-entry structure, importing through its own subsidiary incorporated in Brazil with full control over pricing and customs documentation."
+    }
+   ]
+  },
+  "pt": {
+   "role": "Due Diligence e Inteligência de Campo no Brasil",
+   "credential": "Mais de 12 anos coordenando investigações oficiais de alta complexidade sobre as mais variadas modalidades de fraudes como Delegado de Polícia no Brasil, além de formação em Direito, pós-graduação em Direito Criminal e Processual Penal, e ampla expertise em due diligence, compliance e legislações de diferentes países.",
+   "headline": "Quem é, de fato, a contraparte do outro lado do contrato?",
+   "sub": "Due diligence e verificação in loco para empresas de todo o mundo que fazem negócios no Brasil: distribuidores, fornecedores, parceiros locais, alvos de aquisição e contratações-chave.",
+   "whatIdo": "Antes de você assinar com uma contraparte brasileira, eu apuro quem realmente é dono e quem administra a empresa, quais processos e sanções realmente importam, qual é a reputação dela no mercado e se a operação existe como foi descrita. Entrego mapeamento societário e de partes relacionadas, triagem de processos, verificação de sanções e registros públicos, inteligência digital de fontes abertas, consultas discretas a fontes e verificação in loco em qualquer lugar do Brasil, com relatórios em inglês ou espanhol e todas as fontes documentadas.",
+   "diffs": [
+    {
+     "t": "Jurídico",
+     "b": "Formação acadêmica em Direito e pós-graduação em Direito Criminal e Processual Penal."
+    },
+    {
+     "t": "Experiência investigativa real",
+     "b": "Prática de inúmeras investigações reais, com diversas especializações na Academia de Polícia em fraudes presenciais e digitais — e não mera verificação documental de rotina."
+    },
+    {
+     "t": "Inteligência investigativa digital",
+     "b": "Pesquisa estruturada em fontes abertas, registros públicos e bases comerciais licenciadas, com apoio de softwares forenses e de análise avançada."
+    },
+    {
+     "t": "Disponibilidade presencial",
+     "b": "Verificação em campo, reuniões com a contraparte e auditoria in loco quando necessário."
+    },
+    {
+     "t": "Base em Brasília",
+     "b": "Perto dos tribunais superiores, dos órgãos reguladores federais e dos órgãos de controle do Brasil, com cobertura nacional e disponibilidade para viajar."
+    }
+   ],
+   "languagesLine": "Fluente em português, inglês e espanhol — alemão e francês em desenvolvimento ativo.",
+   "locationLine": "Base em Brasília, com disponibilidade para trabalho presencial em qualquer lugar do Brasil e no exterior.",
+   "cta": "Se a sua empresa está prestes a fechar com um parceiro brasileiro e precisa ter certeza de quem está do outro lado da mesa, vamos conversar.",
+   "contactLabel": "Entrar em contato",
+   "casesTitle": "Estudos de Caso",
+   "casesSubtitle": "Cenários ilustrativos que mostram como a due diligence e o trabalho de compliance identificam riscos em diferentes jurisdições e modalidades de negócio.",
+   "redFlagLabel": "Red flag:",
+   "actionLabel": "Ação:",
+   "resultLabel": "Resultado:",
+   "cases": [
+    {
+     "route": "França → Brasil",
+     "date": "",
+     "title": "Revenda paralela e fraude comercial",
+     "intro": "Uma fabricante francesa de cosméticos e produtos de higiene pessoal operava no Brasil havia alguns anos exclusivamente por meio de um distribuidor, que também atuava como seu importador, mas passou a investigar a relação após notar queda do preço médio praticado no mercado brasileiro e reclamações de clientes sobre produtos adquiridos fora dos canais autorizados.",
+     "redFlag": "A análise das notas fiscais eletrônicas (NF-e) e dos registros de estoque do distribuidor, obtidos por meio da cláusula contratual de auditoria e comparados ao volume de produtos efetivamente enviados pela fábrica, evidenciou uma discrepância sistemática: parte relevante do estoque era escoada para atacadistas não homologados, fora da política de preços e territórios contratualmente definida, por meio de vendas sem emissão de nota e de notas emitidas por empresas interpostas, de modo a dissimular o desvio de canal.",
+     "action": "O cruzamento desses documentos com os relatórios de vendas fornecidos pelo próprio distribuidor e com a validação das chaves de NF-e no portal público de consulta permitiu reconstruir a cadeia real de distribuição e quantificar o volume desviado ao longo de doze meses. Como o contrato elegia o foro de Paris, a demanda indenizatória tramitou na França, e a etapa brasileira exigiu idas a Brasília por razões que só ali podiam ser tratadas. A primeira foi o acompanhamento, junto ao Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional (DRCI) do Ministério da Justiça, do pedido de cooperação jurídica formulado pela Justiça francesa para a produção de provas no Brasil. A segunda foi o pedido de homologação da decisão estrangeira perante o Superior Tribunal de Justiça, conduzido por advogado parceiro regularmente inscrito na OAB, já que se trata de atuação privativa da advocacia; nessa etapa, a consultoria limitou-se a acompanhá-lo. Aproveitando a presença na capital, foram ainda realizadas diligências junto à Anvisa, para verificar a titularidade das regularizações sanitárias dos produtos, todas em nome do distribuidor, na condição de importador e detentor no país, sem cláusula contratual que assegurasse sua transferência, à Receita Federal, para apresentar notícia de irregularidade sobre as operações dissimuladas, com comunicação paralela à secretaria de fazenda do estado do distribuidor, competente quanto ao ICMS, e à seção consular da Embaixada da França, onde o representante legal da fabricante, em visita ao Brasil, outorgou a procuração destinada ao processo em curso na França.",
+     "result": "O contrato de distribuição foi rescindido com base contratual documentada, evitando a renovação automática prevista para o trimestre seguinte. A transferência das regularizações sanitárias para a nova importadora indicada pela fabricante foi negociada como condição da rescisão, afastando o risco de interrupção da comercialização no país, e o pedido de homologação da condenação obtida na França foi levado ao STJ, etapa indispensável para executá-la no Brasil. A fabricante estruturou, por fim, um novo modelo de distribuição com cláusulas de auditoria periódica, rastreabilidade fiscal obrigatória e transferência garantida das regularizações sanitárias em caso de rescisão."
+    },
+    {
+     "route": "Alemanha → Brasil",
+     "date": "",
+     "title": "Conflito de interesses em licitação pública",
+     "intro": "Uma indústria alemã do setor de equipamentos médicos avaliava a contratação de um representante comercial local para viabilizar sua participação em licitações públicas estaduais no Brasil. O representante indicado apresentava excelente histórico de relacionamento com órgãos públicos e prometia agilidade no processo de habilitação.",
+     "redFlag": "A due diligence identificou que um ex-sócio da empresa representante, retirado do quadro societário poucas semanas antes do início das tratativas, havia deixado, menos de dezoito meses antes, um cargo de direção em uma secretaria estadual diretamente responsável por processos de compras na área de saúde — vínculo não mencionado espontaneamente durante as negociações. Ainda que não houvesse violação formal da quarentena estadual, o risco de conflito de interesses era evidente. Verificou-se também que a empresa se sagrara vencedora de certame anterior, posteriormente anulado por indícios de direcionamento do edital.",
+     "action": "O mapeamento societário e a checagem de vínculos pretéritos com a administração pública foram cruzados com as regras estaduais de quarentena e de conflito de interesses e com os parâmetros de diligência sobre terceiros previstos no Decreto 11.129/2022 (art. 57), regulamentador da Lei 12.846/2013 (Lei Anticorrupção), e no Foreign Corrupt Practices Act (FCPA), este último aplicável à matriz alemã em razão de sua listagem em bolsa americana. A análise documental foi complementada por diligências in loco: visitas à sede declarada do representante e ao endereço operacional informado, entrevistas com fornecedores e ex-colaboradores e verificação presencial, junto à junta comercial e a cartórios de registro, da cronologia das alterações contratuais — o que confirmou que, apesar da retirada formal do quadro societário, o ex-dirigente público seguia à frente da gestão da empresa.",
+     "result": "O cliente optou por não formalizar a representação comercial nos termos originalmente propostos, redesenhando o modelo de entrada no mercado com um parceiro sem vínculos recentes com o setor público e submetendo o novo arranjo a um programa de compliance de terceiros com cláusulas anticorrupção reforçadas."
+    },
+    {
+     "route": "Reino Unido → Chile",
+     "date": "",
+     "title": "Pessoa politicamente exposta oculta",
+     "intro": "Um fundo britânico estruturava uma operação de aquisição minoritária em uma companhia chilena do setor de infraestrutura logística. A contraparte figurava, nos documentos societários apresentados, como uma holding familiar sem qualquer menção a cargos públicos.",
+     "redFlag": "O cruzamento da cadeia societária da holding com listas de pessoas politicamente expostas (PEP) e sanções internacionais revelou que um dos beneficiários finais, embora não constasse como administrador formal, era cônjuge de um ex-ministro, afastado do cargo havia menos de um ano, cuja pasta era ligada à regulação do próprio setor de infraestrutura em que a companhia-alvo operava — uma sobreposição de interesses não revelada na documentação inicial.",
+     "action": "A análise de beneficiário final (UBO) foi aprofundada além do primeiro nível societário, incluindo vínculos familiares e patrimoniais, em linha com as exigências de due diligence reforçada para PEP, seus familiares e pessoas próximas previstas nas Money Laundering Regulations 2017 (reg. 35), às quais a gestora do fundo está sujeita, e com os adequate procedures da seção 7 do UK Bribery Act.",
+     "result": "A operação foi mantida, porém renegociada com a inclusão de declarações e garantias específicas sobre PEP, mecanismos de monitoramento contínuo e um canal de auditoria independente sobre futuras interações da companhia com órgãos regulatórios do setor."
+    },
+    {
+     "route": "Estados Unidos → Paraguai",
+     "date": "",
+     "title": "Estruturas societárias em cascata",
+     "intro": "Uma indústria americana de equipamentos agrícolas buscava fechar com uma trading paraguaia, responsável por atender três países da região, um contrato de distribuição exclusiva com vendas a prazo lastreadas em linha de crédito comercial. Antes de assinar, contratou due diligence sobre a contraparte.",
+     "redFlag": "O levantamento societário revelou que a trading era controlada por meio de uma cadeia de quatro empresas de fachada registradas em nome de interpostas pessoas, sem funcionários ou operação real declarada — padrão típico de ocultação de beneficiário final. O endereço fiscal dessas empresas coincidia com o de um escritório de contabilidade que respondia por outras 40 empresas sem atividade aparente.",
+     "action": "Cruzamento de dados societários com registros públicos paraguaios e brasileiros, identificação do real controlador por trás da cadeia — um empresário brasileiro, ex-sócio de empresa concorrente e previamente processado no Brasil por evasão de divisas — e elaboração de relatório de risco recomendando renegociação contratual.",
+     "result": "O cliente renegociou o contrato, condicionando sua eficácia à comprovação da estrutura societária e do beneficiário final da trading, e reduziu em 70% o limite de crédito inicialmente previsto, limitando a exposição a um parceiro comercial de perfil de risco elevado."
+    },
+    {
+     "route": "Espanha → Brasil",
+     "date": "",
+     "title": "Sobrefaturamento em operação de comércio exterior",
+     "intro": "Uma tradicional empresa espanhola do setor de máquinas e componentes industriais avaliava formalizar uma joint venture com um importador brasileiro para importar e distribuir no Brasil parte de sua linha de produtos. As demonstrações financeiras do parceiro local apresentavam margens operacionais anormalmente baixas para o setor.",
+     "redFlag": "A comparação entre os valores constantes das declarações de importação (DI e, nas operações mais recentes, DUIMP) apresentadas pelo próprio parceiro durante as negociações e os preços internacionais de referência para produtos equivalentes revelou um padrão recorrente de sobrefaturamento nas operações do importador com fornecedores de uma terceira jurisdição, indício compatível com estruturas de lavagem de dinheiro baseada em comércio (trade-based money laundering) e não com simples ineficiência operacional.",
+     "action": "Os dados aduaneiros fornecidos pelo parceiro foram cruzados com as estatísticas agregadas do Comex Stat, com as estatísticas-espelho de exportação da jurisdição dos fornecedores, com bases de preços internacionais de referência e com o histórico societário dos fornecedores estrangeiros envolvidos, mapeando possíveis relações de vínculo não declaradas entre importador e fornecedor.",
+     "result": "A joint venture foi abandonada antes da assinatura, e a empresa espanhola optou por uma estrutura alternativa de entrada no mercado brasileiro, com importação por subsidiária própria constituída no Brasil e controle integral sobre a precificação e a documentação aduaneira das operações."
+    }
+   ]
+  },
+  "de": {
+   "role": "Due Diligence & Vor-Ort-Ermittlung in Brasilien",
+   "credential": "Über 12 Jahre Leitung hochkomplexer öffentlicher Ermittlungen zu den unterschiedlichsten Betrugsformen als Delegado de Polícia (~ Polizeichef) in Brasilien, mit einem Jurastudium, einer postgradualen Weiterbildung in Straf- und Strafprozessrecht sowie umfassender Expertise in Due Diligence, Compliance und der Gesetzgebung verschiedener Länder.",
+   "headline": "Wer steht tatsächlich auf der anderen Seite des Vertrags?",
+   "sub": "Due-Diligence-Prüfungen und Überprüfungen vor Ort für weltweit tätige Unternehmen, die in Brasilien geschäftlich aktiv sind: Vertriebspartner, Lieferanten, lokale Partner, Übernahmeziele und wichtige Neueinstellungen.",
+   "whatIdo": "Bevor Sie einen Vertrag mit einem brasilianischen Vertragspartner abschließen, finde ich heraus, wem das Unternehmen tatsächlich gehört und wer es leitet, welche Rechtsstreitigkeiten und Sanktionen wirklich von Bedeutung sind, welchen Ruf es auf dem Markt genießt und ob seine Geschäftstätigkeit tatsächlich so stattfindet, wie beschrieben. Ich biete die Ermittlung von Eigentumsverhältnissen und verbundenen Parteien, die Einordnung von Rechtsstreitigkeiten, die Überprüfung von Sanktionen und öffentlichen Registern, digitale Open-Source-Recherchen, diskrete Quellenanfragen sowie Vor-Ort-Überprüfungen überall in Brasilien – mit Berichten auf Englisch oder Spanisch und Dokumentation aller Quellen.",
+   "diffs": [
+    {
+     "t": "Juristische Ausbildung",
+     "b": "Jurastudium mit postgradualer Weiterbildung in Straf- und Strafprozessrecht."
+    },
+    {
+     "t": "Praktische Ermittlungserfahrung",
+     "b": "Zahlreiche praktische Ermittlungen, mit vielfältiger Spezialisierung an der Polizeiakademie auf Präsenz- und Digitalbetrug — keine bloße Dokumentenprüfung."
+    },
+    {
+     "t": "Digitale Ermittlungsintelligenz",
+     "b": "Strukturierte Open-Source-Recherchen, öffentliche Register und lizenzierte kommerzielle Datenbanken, unterstützt durch forensische Software und fortschrittliche Analysetools."
+    },
+    {
+     "t": "Verfügbarkeit vor Ort",
+     "b": "Feldverifizierung, Gespräche mit der Gegenpartei und Vor-Ort-Prüfungen bei Bedarf."
+    },
+    {
+     "t": "Sitz in Brasília",
+     "b": "Nähe zu Brasiliens obersten Gerichten, Bundesaufsichtsbehörden und Rechnungsprüfungsstellen, mit landesweiter Abdeckung und Reisebereitschaft."
+    }
+   ],
+   "languagesLine": "Fließend in Portugiesisch, Englisch und Spanisch — Deutsch und Französisch in aktivem Aufbau.",
+   "locationLine": "Mit Sitz in Brasília, für Einsätze vor Ort überall in Brasilien und im Ausland verfügbar.",
+   "cta": "Wenn Ihr Unternehmen kurz davor steht, einen Vertrag mit einem brasilianischen Partner abzuschließen, und Gewissheit darüber benötigt, wer auf der anderen Seite des Verhandlungstisches sitzt, lassen Sie uns sprechen.",
+   "contactLabel": "Kontakt aufnehmen",
+   "casesTitle": "Fallstudien",
+   "casesSubtitle": "Illustrative Szenarien, die zeigen, wie Due Diligence und Compliance-Arbeit Risiken über verschiedene Jurisdiktionen und Geschäftsarten hinweg aufdecken.",
+   "redFlagLabel": "Red Flag:",
+   "actionLabel": "Maßnahme:",
+   "resultLabel": "Ergebnis:",
+   "cases": [
+    {
+     "route": "Frankreich → Brasilien",
+     "date": "",
+     "title": "Parallelvertrieb und Handelsbetrug",
+     "intro": "Ein französischer Hersteller von Kosmetik- und Körperpflegeprodukten war seit mehreren Jahren in Brasilien ausschließlich über einen Vertriebspartner tätig, der zugleich als Importeur fungierte. Das Unternehmen begann die Geschäftsbeziehung zu untersuchen, nachdem es einen Rückgang des durchschnittlichen Marktpreises in Brasilien sowie Kundenbeschwerden über außerhalb autorisierter Kanäle erworbene Produkte festgestellt hatte.",
+     "redFlag": "Die Analyse der elektronischen Steuerrechnungen (NF-e, Brasiliens verpflichtendes elektronisches Rechnungssystem) und der Lagerbestände des Vertriebspartners, die aufgrund der vertraglichen Prüfungsklausel eingeholt und mit der tatsächlich vom Werk versendeten Menge verglichen wurden, ergab eine systematische Diskrepanz: Ein erheblicher Teil des Bestands wurde außerhalb der vertraglich festgelegten Preis- und Gebietspolitik an nicht autorisierte Großhändler weitergeleitet — durch Verkäufe ohne Rechnungsstellung sowie durch Rechnungen zwischengeschalteter Unternehmen, um die Kanalabweichung zu verschleiern.",
+     "action": "Der Abgleich dieser Unterlagen mit den vom Vertriebspartner selbst gelieferten Verkaufsberichten sowie die Validierung der NF-e-Rechnungsschlüssel über das öffentliche Abfrageportal ermöglichten es, die tatsächliche Vertriebskette zu rekonstruieren und das über zwölf Monate abgezweigte Volumen zu beziffern. Da der Vertrag Paris als Gerichtsstand vorsah, wurde die Schadensersatzklage in Frankreich verhandelt; der brasilianische Teil des Verfahrens erforderte Reisen nach Brasília für Schritte, die sich nur dort erledigen ließen. Der erste betraf die Begleitung — beim Referat für Vermögensrückgewinnung und internationale Rechtshilfe (DRCI) im Justizministerium — des von der französischen Justiz gestellten Rechtshilfeersuchens zur Beweiserhebung in Brasilien. Der zweite war der Antrag auf Anerkennung des ausländischen Urteils vor dem Obersten Gerichtshof (STJ), Brasiliens höchster Instanz für nicht-verfassungsrechtliche Fragen, der von einem Partneranwalt mit ordnungsgemäßer Zulassung bei der brasilianischen Anwaltskammer (OAB) betrieben wurde, da es sich um eine der Anwaltschaft vorbehaltene Tätigkeit handelt; die Beratungsleistung beschränkte sich hier auf dessen Begleitung. Die Anwesenheit in der Hauptstadt wurde zudem genutzt, um bei der brasilianischen Gesundheitsbehörde Anvisa die Inhaberschaft der Zulassungen der Produkte zu überprüfen — sämtlich auf den Vertriebspartner als Importeur und lokalen Inhaber eingetragen, ohne Vertragsklausel, die deren Übertragung sicherstellte —, bei der Bundessteuerbehörde (Receita Federal) Anzeige über die verschleierten Vorgänge zu erstatten, mit paralleler Mitteilung an die für die Landesumsatzsteuer (ICMS) zuständige Finanzbehörde des Bundesstaates des Vertriebspartners, sowie in der Konsularabteilung der französischen Botschaft, wo der gesetzliche Vertreter des Herstellers während eines Brasilienbesuchs die für das laufende Verfahren in Frankreich bestimmte Vollmacht unterzeichnete.",
+     "result": "Der Vertriebsvertrag wurde auf dokumentierter vertraglicher Grundlage gekündigt, wodurch seine automatische Verlängerung im folgenden Quartal verhindert wurde. Die Übertragung der Produktzulassungen auf den vom Hersteller benannten neuen Importeur wurde als Bedingung der Kündigung ausgehandelt, wodurch das Risiko einer Unterbrechung des Vertriebs im Land beseitigt wurde; der Antrag auf Anerkennung des in Frankreich erwirkten Urteils wurde beim STJ eingereicht — ein für dessen Vollstreckung in Brasilien unverzichtbarer Schritt. Der Hersteller baute schließlich ein neues Vertriebsmodell mit periodischen Prüfklauseln, verpflichtender steuerlicher Rückverfolgbarkeit und garantierter Übertragung der Produktzulassungen im Kündigungsfall auf."
+    },
+    {
+     "route": "Deutschland → Brasilien",
+     "date": "",
+     "title": "Interessenkonflikt bei einer öffentlichen Ausschreibung",
+     "intro": "Ein deutscher Hersteller von Medizingeräten prüfte die Beauftragung eines lokalen Handelsvertreters, um an bundesstaatlichen öffentlichen Ausschreibungen in Brasilien teilzunehmen. Der vorgeschlagene Vertreter verfügte über eine ausgezeichnete Erfolgsbilanz im Umgang mit Behörden und versprach ein zügiges Zulassungsverfahren.",
+     "redFlag": "Die Due Diligence ergab, dass ein ehemaliger Gesellschafter der Vertreterfirma — wenige Wochen vor Verhandlungsbeginn aus der Gesellschaft ausgeschieden — weniger als achtzehn Monate zuvor eine Leitungsposition in einem Landessekretariat innegehabt hatte, das unmittelbar für Beschaffungsprozesse im Gesundheitsbereich zuständig war — eine Verbindung, die während der Verhandlungen nicht von sich aus offengelegt wurde. Zwar wurde keine formale Karenzzeit-Vorschrift verletzt, doch war das Risiko eines Interessenkonflikts offensichtlich. Zudem stellte sich heraus, dass das Unternehmen eine frühere Ausschreibung gewonnen hatte, die später wegen Anzeichen einer zu seinen Gunsten manipulierten Ausschreibung annulliert wurde.",
+     "action": "Die gesellschaftsrechtliche Kartierung und die Überprüfung früherer Verbindungen zur öffentlichen Verwaltung wurden mit den bundesstaatlichen Karenzzeit- und Interessenkonflikt-Vorschriften sowie mit den in Dekret 11.129/2022 (Art. 57) vorgesehenen Standards zur Drittparteiprüfung, das Brasiliens Antikorruptionsgesetz (Gesetz 12.846/2013) konkretisiert, und mit dem US-amerikanischen Foreign Corrupt Practices Act (FCPA) abgeglichen — Letzterer anwendbar auf die deutsche Muttergesellschaft aufgrund ihrer Notierung an einer US-Börse. Die Dokumentenprüfung wurde durch Vor-Ort-Ermittlungen ergänzt: Besuche am angegebenen Sitz und an der operativen Adresse des Vertreters, Interviews mit Lieferanten und ehemaligen Mitarbeitern sowie eine persönliche Überprüfung der Chronologie gesellschaftsrechtlicher Änderungen beim Handelsregister und bei Notariaten — wodurch bestätigt wurde, dass der ehemalige Amtsträger trotz seines formellen Ausscheidens aus der Gesellschafterstruktur weiterhin faktisch die Geschäftsführung innehatte.",
+     "result": "Der Kunde entschied sich, die Handelsvertretung nicht wie ursprünglich vorgeschlagen zu formalisieren, gestaltete sein Markteintrittsmodell mit einem Partner ohne jüngere Verbindungen zum öffentlichen Sektor neu und unterwarf die neue Vereinbarung einem Drittparteien-Compliance-Programm mit verschärften Antikorruptionsklauseln."
+    },
+    {
+     "route": "Vereinigtes Königreich → Chile",
+     "date": "",
+     "title": "Verdeckte politisch exponierte Person",
+     "intro": "Ein britischer Fonds strukturierte eine Minderheitsbeteiligung an einem chilenischen Unternehmen der Logistikinfrastruktur. Die Gegenpartei trat in den vorgelegten Gesellschaftsdokumenten als familiäre Holdinggesellschaft ohne jede Erwähnung öffentlicher Ämter auf.",
+     "redFlag": "Der Abgleich der Eigentümerkette der Holding mit Listen politisch exponierter Personen (PEP) und internationalen Sanktionslisten ergab, dass einer der wirtschaftlich Berechtigten — obwohl formal nicht als Geschäftsführer eingetragen — mit einem ehemaligen Minister verheiratet war, der sein Amt vor weniger als einem Jahr niedergelegt hatte und dessen Ressort mit der Regulierung genau des Infrastruktursektors verbunden war, in dem das Zielunternehmen tätig war — eine Interessenüberschneidung, die in der ursprünglichen Dokumentation nicht offengelegt worden war.",
+     "action": "Die Analyse des wirtschaftlich Berechtigten (UBO) wurde über die erste gesellschaftsrechtliche Ebene hinaus vertieft und umfasste familiäre und vermögensrechtliche Verbindungen, im Einklang mit den nach den Money Laundering Regulations 2017 (Regulation 35) erforderlichen verstärkten Sorgfaltspflichten gegenüber PEP, deren Familienangehörigen und nahestehenden Personen, denen die Fondsverwaltungsgesellschaft unterliegt, sowie mit den 'adequate procedures' nach Section 7 des UK Bribery Act.",
+     "result": "Die Transaktion wurde fortgeführt, jedoch neu verhandelt und um spezifische Zusicherungen und Gewährleistungen zum PEP-Status, laufende Überwachungsmechanismen und einen unabhängigen Prüfungskanal für künftige Interaktionen des Unternehmens mit den Regulierungsbehörden der Branche ergänzt."
+    },
+    {
+     "route": "Vereinigte Staaten → Paraguay",
+     "date": "",
+     "title": "Kaskadenartige Gesellschaftsstrukturen",
+     "intro": "Ein US-amerikanischer Hersteller von Landmaschinen verhandelte mit einer paraguayischen Handelsgesellschaft, die drei Länder der Region belieferte, über einen Alleinvertriebsvertrag mit kreditfinanzierten Zahlungszielen. Vor Vertragsabschluss beauftragte er eine Due Diligence der Gegenpartei.",
+     "redFlag": "Die gesellschaftsrechtliche Prüfung ergab, dass die Handelsgesellschaft über eine Kette von vier Briefkastenfirmen kontrolliert wurde, die auf Strohleute eingetragen waren, ohne Angestellte oder erklärte reale Geschäftstätigkeit — ein klassisches Muster zur Verschleierung des wirtschaftlich Berechtigten. Die Steueradresse dieser Firmen stimmte mit der eines Buchhaltungsbüros überein, das für vierzig weitere Unternehmen ohne erkennbare Aktivität verantwortlich zeichnete.",
+     "action": "Gesellschaftsrechtliche Daten wurden mit öffentlichen Registern in Paraguay und Brasilien abgeglichen, wodurch der tatsächliche Kontrolleur hinter der Kette identifiziert werden konnte — ein brasilianischer Unternehmer, ehemaliger Gesellschafter eines Konkurrenzunternehmens, der in Brasilien bereits wegen illegalen Devisentransfers strafrechtlich verfolgt worden war — und ein Risikobericht mit der Empfehlung einer Vertragsneuverhandlung wurde erstellt.",
+     "result": "Der Kunde verhandelte den Vertrag neu, machte dessen Wirksamkeit vom Nachweis der Gesellschaftsstruktur und des wirtschaftlich Berechtigten der Handelsgesellschaft abhängig und reduzierte den ursprünglich vorgesehenen Kreditrahmen um 70 %, wodurch das Risiko gegenüber einem Handelspartner mit hohem Risikoprofil begrenzt wurde."
+    },
+    {
+     "route": "Spanien → Brasilien",
+     "date": "",
+     "title": "Überfakturierung im Außenhandelsgeschäft",
+     "intro": "Ein traditionsreiches spanisches Unternehmen aus dem Bereich Maschinen und Industriekomponenten prüfte ein Joint Venture mit einem brasilianischen Importeur, um einen Teil seiner Produktlinie nach Brasilien einzuführen und dort zu vertreiben. Die Finanzberichte des lokalen Partners wiesen für die Branche ungewöhnlich niedrige operative Margen auf.",
+     "redFlag": "Der Vergleich der Werte in den vom Partner selbst während der Verhandlungen vorgelegten Einfuhranmeldungen (DI, bei neueren Vorgängen DUIMP) mit internationalen Referenzpreisen für vergleichbare Produkte ergab ein wiederkehrendes Muster der Überfakturierung in den Geschäften des Importeurs mit Lieferanten aus einer Drittjurisdiktion — ein Hinweis, der eher zu handelsbasierter Geldwäsche (trade-based money laundering) passte als zu einfacher operativer Ineffizienz.",
+     "action": "Die vom Partner bereitgestellten Zolldaten wurden mit aggregierten Statistiken von Comex Stat, mit Spiegelstatistiken der Ausfuhren aus der Lieferantenjurisdiktion, mit internationalen Referenzpreisdatenbanken sowie mit der gesellschaftsrechtlichen Historie der beteiligten ausländischen Lieferanten abgeglichen, um mögliche nicht offengelegte Verbindungen zwischen Importeur und Lieferant aufzudecken.",
+     "result": "Das Joint Venture wurde vor Vertragsunterzeichnung aufgegeben, und das spanische Unternehmen entschied sich für ein alternatives Modell des Markteintritts in Brasilien — mit Einfuhr über eine eigene, in Brasilien gegründete Tochtergesellschaft und vollständiger Kontrolle über Preisgestaltung und Zolldokumentation."
+    }
+   ]
+  },
+  "fr": {
+   "role": "Due diligence et renseignement de terrain au Brésil",
+   "credential": "Plus de 12 ans à la tête d'enquêtes publiques hautement complexes portant sur les formes de fraude les plus diverses en tant que Delegado de Polícia (~ Commissaire de police) au Brésil, avec une licence en droit, une spécialisation en droit pénal et procédure pénale, et une large expertise en due diligence, conformité et législations de différents pays.",
+   "headline": "Qui se trouve réellement de l'autre côté du contrat ?",
+   "sub": "Due diligence et vérification sur le terrain pour les entreprises du monde entier opérant au Brésil : distributeurs, fournisseurs, partenaires locaux, cibles d'acquisition et recrutements clés.",
+   "whatIdo": "Avant que vous ne signiez avec une contrepartie brésilienne, j'identifie ses véritables propriétaires et dirigeants, les litiges et les sanctions qui comptent réellement, sa réputation sur le marché, et je vérifie que ses activités correspondent bien à la description fournie. Je réalise la cartographie de l'actionnariat et des parties liées, le tri des litiges, le filtrage des sanctions et des registres publics, le renseignement numérique en sources ouvertes, des consultations discrètes de sources et des vérifications sur place partout au Brésil. Mes rapports sont rédigés en anglais ou en espagnol, et chaque source est documentée.",
+   "diffs": [
+    {
+     "t": "Formation juridique",
+     "b": "Licence en droit, avec spécialisation en droit pénal et procédure pénale."
+    },
+    {
+     "t": "Expérience d'enquête réelle",
+     "b": "Pratique de nombreuses enquêtes réelles, avec diverses spécialisations à l'Académie de police en fraude en personne et numérique — et non une simple vérification documentaire de routine."
+    },
+    {
+     "t": "Intelligence d'investigation numérique",
+     "b": "Recherche structurée en sources ouvertes, registres publics et bases de données commerciales sous licence, avec l'appui de logiciels forensiques et d'analyse avancée."
+    },
+    {
+     "t": "Disponibilité sur le terrain",
+     "b": "Vérification in situ, rencontres avec la contrepartie et audits sur place si nécessaire."
+    },
+    {
+     "t": "Basé à Brasília",
+     "b": "Proche des hautes juridictions brésiliennes, des autorités de régulation fédérales et des organes de contrôle, avec une couverture nationale et une disponibilité pour se déplacer."
+    }
+   ],
+   "languagesLine": "Parle couramment le portugais, l'anglais et l'espagnol — l'allemand et le français en apprentissage actif.",
+   "locationLine": "Basé à Brasília, disponible pour intervenir sur place partout au Brésil et à l'étranger.",
+   "cta": "Si votre entreprise s'apprête à signer avec un partenaire brésilien et a besoin de certitude sur qui se trouve de l'autre côté de la table, parlons-en.",
+   "contactLabel": "Me contacter",
+   "casesTitle": "Études de cas",
+   "casesSubtitle": "Scénarios illustratifs montrant comment la due diligence et le travail de compliance permettent de détecter des risques dans différentes juridictions et types d'opérations.",
+   "redFlagLabel": "Signal d'alerte :",
+   "actionLabel": "Action :",
+   "resultLabel": "Résultat :",
+   "cases": [
+    {
+     "route": "France → Brésil",
+     "date": "",
+     "title": "Revente parallèle et fraude commerciale",
+     "intro": "Une fabricante française de cosmétiques et de produits d'hygiène personnelle opérait au Brésil depuis plusieurs années exclusivement par l'intermédiaire d'un distributeur, qui agissait également comme son importateur, mais a commencé à enquêter sur la relation après avoir constaté une baisse du prix moyen pratiqué sur le marché brésilien et des plaintes de clients concernant des produits achetés en dehors des circuits autorisés.",
+     "redFlag": "L'analyse des factures électroniques (NF-e, le système brésilien de facturation électronique obligatoire) et des registres de stock du distributeur, obtenus grâce à la clause contractuelle d'audit et comparés au volume effectivement expédié par l'usine, a révélé un écart systématique : une part importante du stock était écoulée vers des grossistes non homologués, en dehors de la politique de prix et de territoires contractuellement définie, par le biais de ventes sans facture et de factures émises par des sociétés interposées, afin de dissimuler le détournement de circuit.",
+     "action": "Le recoupement de ces documents avec les rapports de ventes fournis par le distributeur lui-même, ainsi que la validation des clés des NF-e sur le portail public de consultation, a permis de reconstituer la chaîne réelle de distribution et de quantifier le volume détourné sur douze mois. Le contrat désignant Paris comme for compétent, l'action en dommages-intérêts s'est déroulée en France, et le volet brésilien a nécessité des déplacements à Brasília pour des démarches qui ne pouvaient être menées que là-bas. La première a consisté à suivre, auprès du Département de récupération des avoirs et de coopération juridique internationale (DRCI) du ministère de la Justice, la demande de coopération judiciaire formulée par la justice française pour la production de preuves au Brésil. La seconde a été la demande de reconnaissance (homologation) du jugement étranger devant le Tribunal supérieur de justice (STJ), la plus haute juridiction non constitutionnelle du Brésil, confiée à un avocat partenaire régulièrement inscrit au barreau brésilien (OAB), cette démarche relevant du monopole des avocats ; le rôle du cabinet de conseil s'est limité à l'accompagner. Profitant de la présence dans la capitale, des démarches ont également été menées auprès de l'Anvisa, l'agence sanitaire brésilienne, afin de vérifier la titularité des enregistrements sanitaires des produits — tous au nom du distributeur, en sa qualité d'importateur et de titulaire local, sans clause contractuelle garantissant leur transfert —, auprès de la Receita Federal (administration fiscale fédérale), pour signaler les opérations dissimulées, avec notification parallèle au fisc de l'État du distributeur, compétent en matière de TVA d'État (ICMS), et à la section consulaire de l'ambassade de France, où le représentant légal du fabricant, en visite au Brésil, a signé la procuration destinée à la procédure en cours en France.",
+     "result": "Le contrat de distribution a été résilié sur une base contractuelle documentée, empêchant son renouvellement automatique prévu pour le trimestre suivant. Le transfert des enregistrements sanitaires vers le nouvel importateur désigné par le fabricant a été négocié comme condition de la résiliation, écartant le risque d'interruption de la commercialisation dans le pays, et la demande de reconnaissance de la condamnation obtenue en France a été déposée auprès du STJ, étape indispensable pour l'exécuter au Brésil. Le fabricant a enfin structuré un nouveau modèle de distribution avec des clauses d'audit périodique, une traçabilité fiscale obligatoire et un transfert garanti des enregistrements sanitaires en cas de résiliation."
+    },
+    {
+     "route": "Allemagne → Brésil",
+     "date": "",
+     "title": "Conflit d'intérêts dans un marché public",
+     "intro": "Une entreprise allemande du secteur des équipements médicaux envisageait de recruter un représentant commercial local pour lui permettre de participer à des marchés publics d'États fédérés au Brésil. Le représentant pressenti affichait un excellent historique de relations avec les administrations publiques et promettait une procédure d'habilitation rapide.",
+     "redFlag": "La due diligence a révélé qu'un ancien associé de la société représentante, sorti du capital quelques semaines avant le début des négociations, avait occupé, moins de dix-huit mois auparavant, un poste de direction au sein d'un secrétariat d'État directement responsable des achats dans le secteur de la santé — un lien non mentionné spontanément lors des négociations. Bien qu'aucune règle formelle de délai de viduité (quarantaine) n'ait été violée, le risque de conflit d'intérêts était manifeste. Il a également été établi que la société avait remporté un appel d'offres antérieur, ultérieurement annulé pour indices d'orientation du cahier des charges en sa faveur.",
+     "action": "La cartographie sociétaire et la vérification des liens antérieurs avec l'administration ont été confrontées aux règles d'État sur la viduité et le conflit d'intérêts, ainsi qu'aux exigences de diligence sur les tiers prévues par le décret 11.129/2022 (art. 57), qui met en œuvre la loi anticorruption brésilienne (loi 12.846/2013), et par le Foreign Corrupt Practices Act (FCPA) américain, ce dernier applicable à la maison mère allemande du fait de sa cotation sur une bourse américaine. L'analyse documentaire a été complétée par des diligences sur le terrain : visites du siège déclaré du représentant et de son adresse opérationnelle, entretiens avec des fournisseurs et d'anciens collaborateurs, et vérification sur place, auprès du registre du commerce et des offices notariaux, de la chronologie des modifications statutaires — ce qui a confirmé que, malgré son retrait formel du capital, l'ancien responsable public continuait de diriger effectivement la société.",
+     "result": "Le client a renoncé à formaliser la représentation commerciale dans les termes initialement proposés, en redéfinissant son modèle d'entrée sur le marché autour d'un partenaire sans lien récent avec le secteur public, et en soumettant le nouveau dispositif à un programme de compliance tiers assorti de clauses anticorruption renforcées."
+    },
+    {
+     "route": "Royaume-Uni → Chili",
+     "date": "",
+     "title": "Personne politiquement exposée dissimulée",
+     "intro": "Un fonds britannique structurait une prise de participation minoritaire dans une entreprise chilienne du secteur des infrastructures logistiques. Dans les documents sociétaires présentés, la contrepartie apparaissait comme une holding familiale, sans aucune mention de fonctions publiques.",
+     "redFlag": "Le recoupement de la chaîne actionnariale de la holding avec des listes de personnes politiquement exposées (PPE) et de sanctions internationales a révélé que l'un des bénéficiaires effectifs, bien que non répertorié comme dirigeant formel, était l'époux d'un ancien ministre — ayant quitté ses fonctions depuis moins d'un an — dont le portefeuille était lié à la régulation du secteur d'infrastructure même dans lequel opérait la société cible : un chevauchement d'intérêts non révélé dans la documentation initiale.",
+     "action": "L'analyse du bénéficiaire effectif (UBO) a été approfondie au-delà du premier niveau sociétaire, en incluant les liens familiaux et patrimoniaux, conformément aux exigences de vigilance renforcée applicables aux PPE, à leurs proches et à leurs collaborateurs, prévues par les Money Laundering Regulations 2017 (règlement 35), auxquelles la société de gestion du fonds est soumise, et aux « adequate procedures » de la section 7 du UK Bribery Act.",
+     "result": "L'opération a été maintenue, mais renégociée avec l'ajout de déclarations et garanties spécifiques relatives au statut de PPE, de mécanismes de suivi continu et d'un canal d'audit indépendant sur les futures relations de la société avec les régulateurs du secteur."
+    },
+    {
+     "route": "États-Unis → Paraguay",
+     "date": "",
+     "title": "Structures sociétaires en cascade",
+     "intro": "Un fabricant américain d'équipements agricoles cherchait à conclure, avec une société de négoce (trading) paraguayenne desservant trois pays de la région, un contrat de distribution exclusive assorti de ventes à terme adossées à une ligne de crédit commercial. Avant de signer, il a commandé une due diligence sur la contrepartie.",
+     "redFlag": "L'analyse sociétaire a révélé que la société de négoce était contrôlée par une chaîne de quatre sociétés écrans immatriculées au nom de prête-noms, sans salariés ni activité réelle déclarée — un schéma classique de dissimulation du bénéficiaire effectif. L'adresse fiscale de ces sociétés coïncidait avec celle d'un cabinet comptable qui gérait quarante autres sociétés sans activité apparente.",
+     "action": "Les données sociétaires ont été recoupées avec les registres publics paraguayens et brésiliens, permettant d'identifier le véritable contrôleur derrière la chaîne — un homme d'affaires brésilien, ancien associé d'une entreprise concurrente, précédemment poursuivi au Brésil pour évasion de devises — et un rapport de risque a été rédigé recommandant de renégocier le contrat.",
+     "result": "Le client a renégocié le contrat, en conditionnant son entrée en vigueur à la vérification de la structure sociétaire et du bénéficiaire effectif de la société de négoce, et a réduit de 70 % la ligne de crédit initialement envisagée, limitant son exposition à un partenaire commercial à haut risque."
+    },
+    {
+     "route": "Espagne → Brésil",
+     "date": "",
+     "title": "Surfacturation dans une opération de commerce extérieur",
+     "intro": "Une entreprise espagnole historique du secteur des machines et composants industriels envisageait de créer une joint-venture avec un importateur brésilien pour importer et distribuer au Brésil une partie de sa gamme de produits. Les états financiers du partenaire local affichaient des marges opérationnelles anormalement basses pour le secteur.",
+     "redFlag": "La comparaison entre les valeurs figurant dans les déclarations d'importation (DI, et DUIMP pour les opérations les plus récentes) fournies par le partenaire lui-même durant les négociations et les prix internationaux de référence pour des produits équivalents a révélé un schéma récurrent de surfacturation dans les opérations de l'importateur avec des fournisseurs d'une juridiction tierce — un indice compatible avec des montages de blanchiment fondés sur le commerce (trade-based money laundering) plutôt qu'avec une simple inefficience opérationnelle.",
+     "action": "Les données douanières fournies par le partenaire ont été recoupées avec les statistiques agrégées de Comex Stat, avec les statistiques miroirs d'exportation de la juridiction des fournisseurs, avec des bases de prix internationaux de référence et avec l'historique sociétaire des fournisseurs étrangers concernés, afin d'identifier d'éventuels liens non déclarés entre importateur et fournisseur.",
+     "result": "La joint-venture a été abandonnée avant signature, et l'entreprise espagnole a opté pour un montage alternatif d'entrée sur le marché brésilien, en important via sa propre filiale constituée au Brésil, avec un contrôle intégral sur la tarification et la documentation douanière des opérations."
+    }
+   ]
+  },
+  "es": {
+   "role": "Due diligence e inteligencia de campo en Brasil",
+   "credential": "Más de 12 años dirigiendo investigaciones públicas de alta complejidad sobre las más diversas modalidades de fraude como Delegado de Polícia (~ Comisario de Policía) en Brasil, con formación en Derecho, posgrado en Derecho Penal y Procesal Penal, y amplia experiencia en due diligence, cumplimiento normativo y legislaciones de distintos países.",
+   "headline": "¿Quién está realmente al otro lado del contrato?",
+   "sub": "Due diligence y verificación sobre el terreno para empresas de todo el mundo que hacen negocios en Brasil: distribuidores, proveedores, socios locales, objetivos de adquisición y contrataciones clave.",
+   "whatIdo": "Antes de que firme con una contraparte brasileña, averiguo quién es realmente su propietario y quién la dirige, qué litigios y sanciones son realmente relevantes, cuál es su reputación en el mercado y si su operación existe tal como se describe. Ofrezco mapeo de la estructura de propiedad y de partes vinculadas, clasificación de litigios, revisión de sanciones y registros públicos, inteligencia digital de fuentes abiertas, consultas discretas a fuentes y verificaciones in situ en cualquier lugar de Brasil, con informes en inglés o español y todas las fuentes documentadas.",
+   "diffs": [
+    {
+     "t": "Formación jurídica",
+     "b": "Licenciatura en Derecho, con especialización en Derecho Penal y Procesal Penal."
+    },
+    {
+     "t": "Experiencia investigativa real",
+     "b": "Práctica de innumerables investigaciones reales, con diversas especializaciones en la Academia de Policía en fraudes presenciales y digitales — y no una mera verificación documental de rutina."
+    },
+    {
+     "t": "Inteligencia investigativa digital",
+     "b": "Investigación estructurada de fuentes abiertas, registros públicos y bases de datos comerciales con licencia, con el apoyo de software forense y de análisis avanzado."
+    },
+    {
+     "t": "Disponibilidad presencial",
+     "b": "Verificación en campo, reuniones con la contraparte y auditoría in situ cuando sea necesario."
+    },
+    {
+     "t": "Sede en Brasília",
+     "b": "Cerca de los tribunales superiores, los reguladores federales y los órganos de control de Brasil, con cobertura nacional y disponibilidad para viajar."
+    }
+   ],
+   "languagesLine": "Fluido en portugués, inglés y español — alemán y francés en desarrollo activo.",
+   "locationLine": "Con sede en Brasilia, disponible para trabajo in situ en cualquier lugar de Brasil y en el extranjero.",
+   "cta": "Si su empresa está a punto de firmar con un socio brasileño y necesita certeza sobre quién está al otro lado de la mesa, conversemos.",
+   "contactLabel": "Ponerse en contacto",
+   "casesTitle": "Estudios de Caso",
+   "casesSubtitle": "Escenarios ilustrativos que muestran cómo la due diligence y el trabajo de cumplimiento normativo detectan riesgos en distintas jurisdicciones y tipos de operación.",
+   "redFlagLabel": "Señal de alerta:",
+   "actionLabel": "Acción:",
+   "resultLabel": "Resultado:",
+   "cases": [
+    {
+     "route": "Francia → Brasil",
+     "date": "",
+     "title": "Reventa paralela y fraude comercial",
+     "intro": "Una fabricante francesa de cosméticos y productos de higiene personal operaba en Brasil desde hacía varios años exclusivamente a través de un distribuidor, que también actuaba como su importador, pero comenzó a investigar la relación tras notar una caída en el precio medio practicado en el mercado brasileño y quejas de clientes por productos adquiridos fuera de los canales autorizados.",
+     "redFlag": "El análisis de las facturas fiscales electrónicas (NF-e) y de los registros de inventario del distribuidor, obtenidos mediante la cláusula contractual de auditoría y comparados con el volumen efectivamente enviado por la fábrica, evidenció una discrepancia sistemática: una parte relevante del stock era desviada hacia mayoristas no homologados, fuera de la política de precios y territorios contractualmente definida, mediante ventas sin emisión de factura y facturas emitidas por empresas interpuestas, para disimular el desvío de canal.",
+     "action": "El cruce de estos documentos con los informes de ventas proporcionados por el propio distribuidor, y la validación de las claves de las NF-e en el portal público de consulta, permitió reconstruir la cadena real de distribución y cuantificar el volumen desviado a lo largo de doce meses. Como el contrato fijaba el foro de París, la demanda indemnizatoria se tramitó en Francia, y la etapa brasileña exigió viajes a Brasilia por razones que solo allí podían resolverse. La primera fue el seguimiento, ante el Departamento de Recuperación de Activos y Cooperación Jurídica Internacional (DRCI) del Ministerio de Justicia, de la solicitud de cooperación jurídica formulada por la justicia francesa para la producción de pruebas en Brasil. La segunda fue la solicitud de homologación de la sentencia extranjera ante el Superior Tribunal de Justicia (STJ), el máximo tribunal no constitucional de Brasil, tramitada por un abogado asociado debidamente colegiado (OAB), al tratarse de una actuación reservada a la abogacía; en esa etapa, la consultoría se limitó a acompañarlo. Aprovechando la estancia en la capital, se realizaron además diligencias ante Anvisa, la agencia sanitaria brasileña, para verificar la titularidad de los registros sanitarios de los productos —todos a nombre del distribuidor, en su condición de importador y titular local, sin cláusula contractual que garantizara su transferencia—, ante la Receita Federal, para presentar una denuncia de irregularidad sobre las operaciones disimuladas, con comunicación paralela a la hacienda del estado del distribuidor, competente en materia del impuesto estatal (ICMS), y en la sección consular de la Embajada de Francia, donde el representante legal de la fabricante, en visita a Brasil, otorgó el poder destinado al proceso en curso en Francia.",
+     "result": "El contrato de distribución fue rescindido con base contractual documentada, evitando su renovación automática prevista para el trimestre siguiente. La transferencia de los registros sanitarios a la nueva importadora designada por la fabricante se negoció como condición de la rescisión, alejando el riesgo de interrupción de la comercialización en el país, y la solicitud de homologación de la condena obtenida en Francia fue presentada ante el STJ, paso indispensable para ejecutarla en Brasil. La fabricante estructuró, por último, un nuevo modelo de distribución con cláusulas de auditoría periódica, trazabilidad fiscal obligatoria y transferencia garantizada de los registros sanitarios en caso de rescisión."
+    },
+    {
+     "route": "Alemania → Brasil",
+     "date": "",
+     "title": "Conflicto de interés en una licitación pública",
+     "intro": "Una industria alemana del sector de equipos médicos evaluaba la contratación de un representante comercial local para viabilizar su participación en licitaciones públicas estatales en Brasil. El representante propuesto presentaba un excelente historial de relación con organismos públicos y prometía agilidad en el proceso de habilitación.",
+     "redFlag": "La due diligence identificó que un ex socio de la empresa representante, retirado de la sociedad pocas semanas antes del inicio de las negociaciones, había ocupado, menos de dieciocho meses antes, un cargo directivo en una secretaría estatal directamente responsable de las compras en el área de salud —vínculo no mencionado espontáneamente durante las negociaciones—. Aunque no hubo violación formal del período de cuarentena estatal, el riesgo de conflicto de interés era evidente. Se verificó también que la empresa había resultado ganadora de una licitación anterior, posteriormente anulada por indicios de direccionamiento del pliego.",
+     "action": "El mapeo societario y la verificación de vínculos previos con la administración pública se cruzaron con las normas estatales de cuarentena y de conflicto de interés y con los parámetros de diligencia sobre terceros previstos en el Decreto 11.129/2022 (art. 57), reglamentario de la Ley 12.846/2013 (Ley Anticorrupción), y con la Foreign Corrupt Practices Act (FCPA) estadounidense, esta última aplicable a la matriz alemana por su cotización en una bolsa de valores de EE. UU. El análisis documental se complementó con diligencias in situ: visitas a la sede declarada del representante y a su domicilio operativo, entrevistas con proveedores y ex empleados, y verificación presencial, ante el registro mercantil y notarías, de la cronología de los cambios societarios —lo que confirmó que, pese a su salida formal de la sociedad, el ex funcionario público seguía al frente de la gestión de la empresa.",
+     "result": "El cliente optó por no formalizar la representación comercial en los términos originalmente propuestos, rediseñando el modelo de entrada al mercado con un socio sin vínculos recientes con el sector público y sometiendo el nuevo esquema a un programa de compliance de terceros con cláusulas anticorrupción reforzadas."
+    },
+    {
+     "route": "Reino Unido → Chile",
+     "date": "",
+     "title": "Persona políticamente expuesta oculta",
+     "intro": "Un fondo británico estructuraba una adquisición minoritaria en una empresa chilena del sector de infraestructura logística. La contraparte figuraba, en los documentos societarios presentados, como una sociedad holding familiar sin mención alguna a cargos públicos.",
+     "redFlag": "El cruce de la cadena societaria de la holding con listas de personas políticamente expuestas (PEP) y sanciones internacionales reveló que uno de los beneficiarios finales, aunque no figuraba como administrador formal, era cónyuge de un ex ministro —que había dejado el cargo menos de un año antes— cuya cartera estaba vinculada a la regulación del propio sector de infraestructura en el que operaba la empresa objetivo: una superposición de intereses no revelada en la documentación inicial.",
+     "action": "El análisis del beneficiario final (UBO) se profundizó más allá del primer nivel societario, incluyendo vínculos familiares y patrimoniales, conforme a las exigencias de debida diligencia reforzada para PEP, sus familiares y allegados previstas en las Money Laundering Regulations 2017 (reg. 35), a las que está sujeta la gestora del fondo, y con los adequate procedures de la sección 7 de la UK Bribery Act.",
+     "result": "La operación se mantuvo, pero fue renegociada incluyendo declaraciones y garantías específicas sobre PEP, mecanismos de monitoreo continuo y un canal de auditoría independiente sobre las futuras interacciones de la compañía con los organismos reguladores del sector."
+    },
+    {
+     "route": "Estados Unidos → Paraguay",
+     "date": "",
+     "title": "Estructuras societarias en cascada",
+     "intro": "Una industria estadounidense de equipos agrícolas buscaba cerrar, con una trading paraguaya responsable de abastecer a tres países de la región, un contrato de distribución exclusiva con ventas a plazo respaldadas por una línea de crédito comercial. Antes de firmar, contrató una due diligence sobre la contraparte.",
+     "redFlag": "El relevamiento societario reveló que la trading estaba controlada mediante una cadena de cuatro empresas de fachada registradas a nombre de testaferros, sin empleados ni operación real declarada —un patrón típico de ocultación del beneficiario final—. El domicilio fiscal de estas empresas coincidía con el de una oficina contable que respondía por otras 40 empresas sin actividad aparente.",
+     "action": "Se cruzaron datos societarios con registros públicos paraguayos y brasileños, identificando al verdadero controlador detrás de la cadena —un empresario brasileño, ex socio de una empresa competidora y previamente procesado en Brasil por evasión de divisas— y se elaboró un informe de riesgo recomendando renegociar el contrato.",
+     "result": "El cliente renegoció el contrato, condicionando su eficacia a la comprobación de la estructura societaria y del beneficiario final de la trading, y redujo en un 70% el límite de crédito inicialmente previsto, limitando la exposición a un socio comercial de perfil de riesgo elevado."
+    },
+    {
+     "route": "España → Brasil",
+     "date": "",
+     "title": "Sobrefacturación en una operación de comercio exterior",
+     "intro": "Una tradicional empresa española del sector de máquinas y componentes industriales evaluaba formalizar una joint venture con un importador brasileño para importar y distribuir en Brasil parte de su línea de productos. Los estados financieros del socio local mostraban márgenes operativos anormalmente bajos para el sector.",
+     "redFlag": "La comparación entre los valores consignados en las declaraciones de importación (DI y, en las operaciones más recientes, DUIMP) presentadas por el propio socio durante las negociaciones y los precios internacionales de referencia para productos equivalentes reveló un patrón recurrente de sobrefacturación en las operaciones del importador con proveedores de una tercera jurisdicción, indicio compatible con estructuras de lavado de dinero basado en el comercio (trade-based money laundering) y no con una simple ineficiencia operativa.",
+     "action": "Los datos aduaneros aportados por el socio se cruzaron con las estadísticas agregadas de Comex Stat, con las estadísticas espejo de exportación de la jurisdicción de los proveedores, con bases de precios internacionales de referencia y con el historial societario de los proveedores extranjeros involucrados, mapeando posibles vínculos no declarados entre importador y proveedor.",
+     "result": "La joint venture fue abandonada antes de la firma, y la empresa española optó por una estructura alternativa de entrada al mercado brasileño, importando a través de una subsidiaria propia constituida en Brasil y con control integral sobre la fijación de precios y la documentación aduanera de las operaciones."
+    }
+   ]
+  }
+ }
+}

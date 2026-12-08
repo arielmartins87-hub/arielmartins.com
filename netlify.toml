@@ -1,0 +1,7 @@
+# Netlify gera o site a cada push no branch main.
+[build]
+  command = "node build.js"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

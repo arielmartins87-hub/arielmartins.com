@@ -1,0 +1,67 @@
+{
+  "en": {
+    "thanksPath": "thank-you/",
+    "lead": "Describe the operation and the counterparty in question. I reply personally, usually within one business day.",
+    "name": "Name",
+    "company": "Company (optional)",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send message",
+    "privacy": "Your details are used solely to respond to this enquiry and are not shared with third parties.",
+    "thanksTitle": "Message received",
+    "thanksBody": "Thank you. I have received your message and will reply personally, usually within one business day.",
+    "back": "Back to the homepage"
+  },
+  "de": {
+    "thanksPath": "de/danke/",
+    "lead": "Beschreiben Sie das Geschäft und die betreffende Gegenpartei. Ich antworte persönlich, in der Regel innerhalb eines Werktages.",
+    "name": "Name",
+    "company": "Unternehmen (optional)",
+    "email": "E-Mail",
+    "message": "Nachricht",
+    "submit": "Nachricht senden",
+    "privacy": "Ihre Angaben werden ausschließlich zur Beantwortung dieser Anfrage verwendet und nicht an Dritte weitergegeben.",
+    "thanksTitle": "Nachricht erhalten",
+    "thanksBody": "Vielen Dank. Ihre Nachricht ist eingegangen; ich antworte persönlich, in der Regel innerhalb eines Werktages.",
+    "back": "Zurück zur Startseite"
+  },
+  "fr": {
+    "thanksPath": "fr/merci/",
+    "lead": "Décrivez l'opération et la contrepartie concernée. Je réponds personnellement, généralement sous un jour ouvré.",
+    "name": "Nom",
+    "company": "Entreprise (facultatif)",
+    "email": "E-mail",
+    "message": "Message",
+    "submit": "Envoyer le message",
+    "privacy": "Vos informations sont utilisées uniquement pour répondre à cette demande et ne sont transmises à aucun tiers.",
+    "thanksTitle": "Message bien reçu",
+    "thanksBody": "Merci. Votre message m'est bien parvenu et je vous répondrai personnellement, généralement sous un jour ouvré.",
+    "back": "Retour à l'accueil"
+  },
+  "es": {
+    "thanksPath": "es/gracias/",
+    "lead": "Describa la operación y la contraparte en cuestión. Respondo personalmente, por lo general en un día hábil.",
+    "name": "Nombre",
+    "company": "Empresa (opcional)",
+    "email": "Correo electrónico",
+    "message": "Mensaje",
+    "submit": "Enviar mensaje",
+    "privacy": "Sus datos se utilizan únicamente para responder a esta consulta y no se comparten con terceros.",
+    "thanksTitle": "Mensaje recibido",
+    "thanksBody": "Gracias. He recibido su mensaje y le responderé personalmente, por lo general en un día hábil.",
+    "back": "Volver al inicio"
+  },
+  "pt": {
+    "thanksPath": "pt/obrigado/",
+    "lead": "Descreva a operação e a contraparte em questão. Respondo pessoalmente, normalmente em um dia útil.",
+    "name": "Nome",
+    "company": "Empresa (opcional)",
+    "email": "E-mail",
+    "message": "Mensagem",
+    "submit": "Enviar mensagem",
+    "privacy": "Seus dados são utilizados apenas para responder a esta solicitação e não são compartilhados com terceiros.",
+    "thanksTitle": "Mensagem recebida",
+    "thanksBody": "Obrigado. Recebi sua mensagem e responderei pessoalmente, normalmente em um dia útil.",
+    "back": "Voltar ao início"
+  }
+}

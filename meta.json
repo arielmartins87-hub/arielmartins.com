@@ -1,0 +1,57 @@
+{
+ "en": {
+  "path": "",
+  "locale": "en_US",
+  "title": "Due Diligence in Brazil | Ariel Martins",
+  "description": "Due diligence and on-the-ground verification of Brazilian partners, suppliers and acquisition targets for companies worldwide, led by an investigator with nearly 13 years of experience.",
+  "map": {
+   "left": "AMERICAS",
+   "center": "BRAZIL",
+   "right": "EUROPE & ASIA"
+  }
+ },
+ "de": {
+  "path": "de/",
+  "locale": "de_DE",
+  "title": "Due Diligence in Brasilien | Ariel Martins",
+  "description": "Due-Diligence-Prüfungen und Überprüfungen vor Ort bei brasilianischen Partnern, Lieferanten und Übernahmezielen für Unternehmen weltweit – durch einen Ermittler mit fast 13 Jahren Erfahrung.",
+  "map": {
+   "left": "AMERIKA",
+   "center": "BRASILIEN",
+   "right": "EUROPA & ASIEN"
+  }
+ },
+ "fr": {
+  "path": "fr/",
+  "locale": "fr_FR",
+  "title": "Due Diligence au Brésil | Ariel Martins",
+  "description": "Due diligence et vérification sur le terrain des partenaires, fournisseurs et cibles d'acquisition brésiliens pour des entreprises du monde entier, par un enquêteur fort de près de 13 ans d'expérience.",
+  "map": {
+   "left": "AMÉRIQUES",
+   "center": "BRÉSIL",
+   "right": "EUROPE ET ASIE"
+  }
+ },
+ "es": {
+  "path": "es/",
+  "locale": "es_ES",
+  "title": "Due Diligence en Brasil | Ariel Martins",
+  "description": "Due diligence y verificación sobre el terreno de socios, proveedores y objetivos de adquisición brasileños para empresas de todo el mundo, a cargo de un investigador con casi 13 años de experiencia.",
+  "map": {
+   "left": "AMÉRICAS",
+   "center": "BRASIL",
+   "right": "EUROPA Y ASIA"
+  }
+ },
+ "pt": {
+  "path": "pt/",
+  "locale": "pt_BR",
+  "title": "Due Diligence no Brasil | Ariel Martins",
+  "description": "Due diligence e verificação in loco de parceiros, fornecedores e alvos de aquisição brasileiros para empresas do mundo todo, conduzidas por um investigador com quase 13 anos de experiência.",
+  "map": {
+   "left": "AMÉRICAS",
+   "center": "BRASIL",
+   "right": "EUROPA E ÁSIA"
+  }
+ }
+}

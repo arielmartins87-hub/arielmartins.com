@@ -1,0 +1,37 @@
+{
+  "en": {
+    "text": "I use cookies to measure how this site is used. Nothing is loaded until you decide.",
+    "accept": "Accept",
+    "reject": "Refuse",
+    "more": "Privacy notice",
+    "aria": "Cookie consent"
+  },
+  "de": {
+    "text": "Ich verwende Cookies, um die Nutzung dieser Website zu messen. Vor Ihrer Entscheidung wird nichts geladen.",
+    "accept": "Akzeptieren",
+    "reject": "Ablehnen",
+    "more": "Datenschutzerklärung",
+    "aria": "Cookie-Einwilligung"
+  },
+  "fr": {
+    "text": "J'utilise des cookies pour mesurer l'utilisation de ce site. Rien n'est chargé avant votre décision.",
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "more": "Politique de confidentialité",
+    "aria": "Consentement aux cookies"
+  },
+  "es": {
+    "text": "Utilizo cookies para medir el uso de este sitio. No se carga nada hasta que usted decida.",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "more": "Política de privacidad",
+    "aria": "Consentimiento de cookies"
+  },
+  "pt": {
+    "text": "Utilizo cookies para medir o uso deste site. Nada é carregado antes da sua decisão.",
+    "accept": "Aceitar",
+    "reject": "Recusar",
+    "more": "Política de privacidade",
+    "aria": "Consentimento de cookies"
+  }
+}
