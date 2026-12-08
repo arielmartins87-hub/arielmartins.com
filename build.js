@@ -23,6 +23,8 @@ if (process.env.FORMER) {
   for (const l of Object.keys(FORMER)) { DATA[l].credential = FORMER[l].credential; DESIGN[l].proof[0] = FORMER[l].proof0; }
 }
 const HAS_PORTRAIT = fs.existsSync('portrait.png');
+const FONT_CSS = fs.readFileSync('fonts/fonts.css', 'utf8');
+const PORTRAIT = fs.existsSync('portrait.webp') ? 'portrait.webp' : 'portrait.png';
 const designCss = fs.readFileSync('design.css', 'utf8') + (process.env.HYBRID ? fs.readFileSync('hybrid.css', 'utf8') : '');
 
 const esc = s => String(s)
@@ -265,7 +267,7 @@ function consentScript() {
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
     document.head.appendChild(s);
     gtag('js', new Date());
-    gtag('config', GA, { anonymize_ip: true });
+    gtag('config', GA);
   }
 
   function grant() {
@@ -289,7 +291,7 @@ function consentScript() {
     var no = document.getElementById('consent-reject');
     var mg = document.getElementById('consent-manage');
     if (ok) ok.addEventListener('click', function () { save('granted'); grant(); hide(); });
-    if (no) no.addEventListener('click', function () { save('denied'); hide(); });
+    if (no) no.addEventListener('click', function () { save('denied'); gtag('consent', 'update', { analytics_storage: 'denied' }); hide(); });
     if (mg) mg.addEventListener('click', function (e) { e.preventDefault(); show(); });
   }
 
@@ -347,7 +349,7 @@ ${cards}
 function legalFooterRow(lang) {
   const p = PRIV[lang];
   const manage = GA4_ID
-    ? `\n    <a href="#" id="consent-manage">${esc(p.manage)}</a>`
+    ? `\n    <button type="button" class="linkbtn" id="consent-manage">${esc(p.manage)}</button>`
     : '';
   return `
   <div class="legal">
@@ -402,7 +404,7 @@ function page(lang) {
   const ogTitle = 'Ariel Martins — ' + d.role;
 
   return `<!doctype html>
-<html lang="${lang}">
+<html lang="${lang === 'pt' ? 'pt-BR' : lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -412,6 +414,23 @@ function page(lang) {
 ${hreflangs}
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="theme-color" content="#171513">
+<script type="application/ld+json">${JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'Ariel Martins — ' + d.role,
+  url: url(lang),
+  image: SITE + '/og-image.png',
+  email: CONTACT_EMAIL,
+  description: m.description,
+  inLanguage: lang,
+  areaServed: { '@type': 'Country', name: 'Brazil' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Brasília', addressRegion: 'DF', addressCountry: 'BR' },
+  knowsLanguage: ['pt', 'en', 'es'],
+  founder: { '@type': 'Person', name: 'Ariel Martins', jobTitle: d.role, sameAs: [LINKEDIN_URL], ...(HAS_PORTRAIT ? { image: SITE + '/' + PORTRAIT } : {}) },
+  sameAs: [LINKEDIN_URL]
+}).replace(/</g, '\\u003c')}</script>
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="${url(lang)}">
@@ -423,23 +442,25 @@ ${altLocales}
 <meta property="og:image" content="${SITE}/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${escAttr(ogTitle)}">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${escAttr(ogTitle)}">
 <meta name="twitter:description" content="${escAttr(d.sub)}">
 <meta name="twitter:image" content="${SITE}/og-image.png">
+<meta name="twitter:image:alt" content="${escAttr(ogTitle)}">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sourceserif4-latin-3084ac.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibmplexsans-latin-a68a20.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+${FONT_CSS}
 ${baseCss.trimEnd()}
 ${navCss}
 ${designCss}
 </style>
 </head>
 <body>
-
+<a class="skip" href="#main">${esc(g.ui.skip)}</a>
 <header class="site-head">
   <a class="brand-row" href="${lang === 'en' ? '/' : '/' + META[lang].path}">
     ${BRAND_MARK}
@@ -449,19 +470,20 @@ ${designCss}
     </div>
   </a>
   <div class="head-right">
-    <nav class="sections" aria-label="Sections">
+    <nav class="sections" aria-label="${escAttr(g.ui.sections)}">
       <a href="#services">${esc(g.nav[0])}</a>
       <a href="#process">${esc(g.nav[1])}</a>
       <a href="#cases">${esc(g.nav[2])}</a>
       <a href="#about">${esc(g.nav[3])}</a>
     </nav>
-    <nav class="langs" aria-label="Language">
+    <nav class="langs" aria-label="${escAttr(g.ui.language)}">
     ${nav}
     </nav>
     <a class="head-cta" href="#contact">${esc(d.contactLabel)}</a>
   </div>
 </header>
 
+<main id="main">
 <section class="hero2">
   <div class="hero2-copy">
     <p class="eyebrow">${esc(g.eyebrow)}</p>
@@ -481,13 +503,13 @@ ${g.cardItems.map(t => `      <li>${esc(t)}</li>`).join('\n')}
   </aside>
 </section>
 
-<section class="proof2" aria-label="Credentials">
+<section class="proof2" aria-label="${escAttr(g.ui.credentials)}">
 ${g.proof.map(p => `  <div><b class="serif">${esc(p[0])}</b><span>${esc(p[1])}</span></div>`).join('\n')}
 </section>
 
 <div class="paper paper-wrap">
 <section class="block" id="services">
-  <p class="eyebrow">${esc(g.whatTitle)}</p>
+  <h2 class="eyebrow">${esc(g.whatTitle)}</h2>
   <p class="what2">${esc(d.whatIdo)}</p>
   <div class="tiers">
 ${g.tiers.map((t, i) => `    <article class="tier"><span class="why-n">0${i + 1}</span><h3 class="serif">${esc(t[0])}</h3><p>${esc(t[1])}</p><div class="tier-time">${esc(t[2])}</div></article>`).join('\n')}
@@ -496,14 +518,14 @@ ${g.tiers.map((t, i) => `    <article class="tier"><span class="why-n">0${i + 1}
 </section>
 
 <section class="block">
-  <p class="eyebrow">${esc(g.whyTitle)}</p>
+  <h2 class="eyebrow">${esc(g.whyTitle)}</h2>
   <div class="why-grid">
 ${d.diffs.map((item, i) => `    <div class="why"><span class="why-n">0${i + 1}</span><div class="t">${esc(item.t)}</div><div class="b">${esc(item.b)}</div></div>`).join('\n')}
   </div>
 </section>
 
 <section class="block" id="process">
-  <p class="eyebrow">${esc(g.processTitle)}</p>
+  <h2 class="eyebrow">${esc(g.processTitle)}</h2>
   <ol class="steps2">
 ${g.steps.map((st, i) => `    <li><span class="step-n">0${i + 1}</span><b>${esc(st[0])}</b><span>${esc(st[1])}</span></li>`).join('\n')}
   </ol>
@@ -511,13 +533,13 @@ ${g.steps.map((st, i) => `    <li><span class="step-n">0${i + 1}</span><b>${esc(
 <section class="block">
   <div class="two-col">
     <div>
-      <p class="eyebrow">${esc(g.limitsTitle)}</p>
+      <h2 class="eyebrow">${esc(g.limitsTitle)}</h2>
       <ul class="limits">
 ${g.limits.map(t => `        <li>${esc(t)}</li>`).join('\n')}
       </ul>
     </div>
     <div class="firms">
-      <p class="eyebrow">${esc(g.firmsTitle)}</p>
+      <h2 class="eyebrow">${esc(g.firmsTitle)}</h2>
       <p>${esc(g.firmsText)}</p>
       <a class="about-link" href="#contact">${esc(d.contactLabel)} →</a>
     </div>
@@ -525,7 +547,7 @@ ${g.limits.map(t => `        <li>${esc(t)}</li>`).join('\n')}
 </section>
 ${casesSection(lang)}
 <section class="block about2${HAS_PORTRAIT ? '' : ' no-photo'}" id="about">
-  ${HAS_PORTRAIT ? `<img class="about-photo" src="/portrait.png" alt="Ariel Martins" width="280" height="320">` : ''}
+  ${HAS_PORTRAIT ? `<img class="about-photo" src="/${PORTRAIT}" alt="Ariel Martins" width="280" height="320" loading="lazy" decoding="async">` : ''}
   <div>
     <p class="eyebrow">${esc(g.aboutTitle)}</p>
     <h2 class="serif">Ariel Martins</h2>
@@ -543,7 +565,7 @@ ${casesSection(lang)}
     <form name="contact-${lang}" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/${f.thanksPath}">
       <input type="hidden" name="form-name" value="contact-${lang}">
       <input type="hidden" name="lang" value="${lang}">
-      <p class="hp"><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <p class="hp" aria-hidden="true"><label>${esc(g.ui.hp)} <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="field">
         <label for="f-name">${esc(f.name)}</label>
         <input id="f-name" type="text" name="name" autocomplete="name" required>
@@ -567,6 +589,7 @@ ${casesSection(lang)}
 </section>
 
 </div>
+</main>
 <footer>
   <div class="cta serif">${esc(d.cta)}</div>
   <div class="meta">${esc(d.languagesLine)}</div>
@@ -596,7 +619,7 @@ function privacyPage(lang) {
   ).join('\n');
 
   return `<!doctype html>
-<html lang="${lang}">
+<html lang="${lang === 'pt' ? 'pt-BR' : lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -605,10 +628,10 @@ function privacyPage(lang) {
 <link rel="canonical" href="${SITE}${privUrl(lang)}">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sourceserif4-latin-3084ac.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibmplexsans-latin-a68a20.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+${FONT_CSS}
 ${baseCss.trimEnd()}
 ${navCss}
 </style>
@@ -623,7 +646,7 @@ ${navCss}
       <div class="role">${esc(d.role)}</div>
     </div>
   </a>
-  <nav class="langs" aria-label="Language">
+  <nav class="langs" aria-label="${escAttr(DESIGN[lang].ui.language)}">
     ${nav}
   </nav>
 </header>
@@ -657,7 +680,7 @@ function thanksPage(lang) {
   const home = lang === 'en' ? '/' : '/' + META[lang].path;
 
   return `<!doctype html>
-<html lang="${lang}">
+<html lang="${lang === 'pt' ? 'pt-BR' : lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -665,10 +688,10 @@ function thanksPage(lang) {
 <meta name="robots" content="noindex, follow">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sourceserif4-latin-3084ac.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibmplexsans-latin-a68a20.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+${FONT_CSS}
 ${baseCss.trimEnd()}
 ${navCss}
 </style>
@@ -758,7 +781,9 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap());
 fs.writeFileSync(path.join(OUT, 'robots.txt'),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
-for (const asset of ['og-image.png', 'favicon.png', 'favicon.ico', 'google4a21d1780b580084.html'].concat(HAS_PORTRAIT ? ['portrait.png'] : [])) {
+fs.mkdirSync(path.join(OUT, 'fonts'), { recursive: true });
+for (const ff of fs.readdirSync('fonts').filter(x => x.endsWith('.woff2'))) fs.copyFileSync(path.join('fonts', ff), path.join(OUT, 'fonts', ff));
+for (const asset of ['og-image.png', 'favicon.png', 'favicon.ico', 'google4a21d1780b580084.html'].concat(HAS_PORTRAIT ? [PORTRAIT] : [])) {
   fs.copyFileSync(asset, path.join(OUT, asset));
 }
 
