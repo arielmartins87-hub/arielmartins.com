@@ -3,9 +3,9 @@
 O Netlify publica o site sozinho a cada push no branch `main`: roda `node build.js`
 e serve a pasta `dist/` (ver `netlify.toml`). Não há mais upload manual de zip.
 
-Editar o conteúdo nos arquivos de dados, nunca no HTML gerado. Para conferir localmente:
+Editar o conteúdo nos arquivos de dados, nunca no HTML gerado. Para conferir localmente (mesmas variáveis do `netlify.toml`):
 
-    node build.js
+    FORMER=1 HYBRID=1 node build.js
 
 Gera `dist/` com as páginas nos cinco idiomas (EN, DE, FR, ES, PT), sitemap e robots,
 e copia `og-image.png`, `favicon.png`, `favicon.ico` e o arquivo de verificação do
@@ -19,6 +19,9 @@ Google (`google4a21d1780b580084.html`) para a raiz.
 | `privacy.json` | política de privacidade |
 | `consent.json` | banner de consentimento |
 | `_css_full.txt` | CSS base |
+| `design.json`, `design.css` | layout A (escuro refinado) |
+| `hybrid.css` | variante híbrida (miolo claro), ativada por `HYBRID=1` |
+| `former.json` | textos "ex-Delegado", ativados por `FORMER=1` |
 | `make_favicon.py` | gera favicon.png e favicon.ico |
 
 O ID do GA4 está no topo de `build.js` (ou na variável de ambiente `GA4_ID`). Vazio desativa banner e tag.

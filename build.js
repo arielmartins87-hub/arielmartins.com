@@ -17,6 +17,13 @@ const FORM = JSON.parse(fs.readFileSync('form.json', 'utf8'));
 const PRIV = JSON.parse(fs.readFileSync('privacy.json', 'utf8'));
 const CONSENT = JSON.parse(fs.readFileSync('consent.json', 'utf8'));
 const baseCss = fs.readFileSync('_css_full.txt', 'utf8');
+const DESIGN = JSON.parse(fs.readFileSync('design.json', 'utf8'));
+if (process.env.FORMER) {
+  const FORMER = JSON.parse(fs.readFileSync('former.json', 'utf8'));
+  for (const l of Object.keys(FORMER)) { DATA[l].credential = FORMER[l].credential; DESIGN[l].proof[0] = FORMER[l].proof0; }
+}
+const HAS_PORTRAIT = fs.existsSync('portrait.png');
+const designCss = fs.readFileSync('design.css', 'utf8') + (process.env.HYBRID ? fs.readFileSync('hybrid.css', 'utf8') : '');
 
 const esc = s => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -196,7 +203,7 @@ const BRAND_MARK = `<svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="tru
       <line x1="19" y1="24" x2="39" y2="24" stroke="var(--brass)" stroke-width="2.4" stroke-linecap="round"/>
       <line x1="19" y1="31" x2="39" y2="31" stroke="var(--ink-soft)" stroke-width="2.4" stroke-linecap="round"/>
       <line x1="19" y1="38" x2="32" y2="38" stroke="var(--ink-soft)" stroke-width="2.4" stroke-linecap="round"/>
-      <circle cx="42" cy="42" r="13" fill="rgba(138,90,34,0.10)" stroke="var(--brass)" stroke-width="3.6"/>
+      <circle cx="42" cy="42" r="13" fill="rgba(209,154,91,0.14)" stroke="var(--brass)" stroke-width="3.6"/>
       <path d="M35.5 46 Q 42 50 48.5 46" fill="none" stroke="var(--brass)" stroke-width="1.3" stroke-dasharray="0.6 3.4" stroke-linecap="round"/>
       <circle cx="35.5" cy="46" r="1.1" fill="var(--gold)"/>
       <circle cx="42" cy="48.4" r="1.1" fill="var(--gold)"/>
@@ -304,7 +311,9 @@ function casesSection(lang) {
 
   const chevron = '<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
-  const cards = d.cases.map((c, i) => `      <details class="case-card"${i === 0 ? ' open' : ''}>
+  const isBr = c => /bra[sz]il|brésil/i.test(c.route.split(/→|->/).pop());
+  const ordered = d.cases.filter(isBr).concat(d.cases.filter(c => !isBr(c)));
+  const cards = ordered.map((c, i) => `      <details class="case-card">
         <summary>
           <div class="case-summary-text">
             <div class="case-route">${esc(c.route)}</div>
@@ -367,6 +376,7 @@ function page(lang) {
   const d = DATA[lang];
   const m = META[lang];
   const f = FORM[lang];
+  const g = DESIGN[lang];
 
   const hreflangs = ORDER
     .map(l => `<link rel="alternate" hreflang="${l}" href="${url(l)}">`)
@@ -425,51 +435,103 @@ ${altLocales}
 <style>
 ${baseCss.trimEnd()}
 ${navCss}
+${designCss}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="brand-row">
+<header class="site-head">
+  <a class="brand-row" href="${lang === 'en' ? '/' : '/' + META[lang].path}">
     ${BRAND_MARK}
     <div class="brand">
       <div class="name serif">Ariel Martins</div>
       <div class="role">${esc(d.role)}</div>
     </div>
-  </div>
-  <nav class="langs" aria-label="Language">
+  </a>
+  <div class="head-right">
+    <nav class="sections" aria-label="Sections">
+      <a href="#services">${esc(g.nav[0])}</a>
+      <a href="#process">${esc(g.nav[1])}</a>
+      <a href="#cases">${esc(g.nav[2])}</a>
+      <a href="#about">${esc(g.nav[3])}</a>
+    </nav>
+    <nav class="langs" aria-label="Language">
     ${nav}
-  </nav>
+    </nav>
+    <a class="head-cta" href="#contact">${esc(d.contactLabel)}</a>
+  </div>
 </header>
 
-<section class="hero">
-  <div class="hero-inner">
+<section class="hero2">
+  <div class="hero2-copy">
+    <p class="eyebrow">${esc(g.eyebrow)}</p>
     <h1 class="serif">${esc(d.headline)}</h1>
-    <div class="sub">${esc(d.sub)}</div>
-    <div class="credential">${esc(d.credential)}</div>
+    <p class="hero2-sub">${esc(d.sub)}</p>
+    <div class="hero2-ctas">
+      <a class="cta-btn" href="#contact">${esc(d.contactLabel)}</a>
+      <a class="cta-ghost" href="#cases">${esc(d.casesTitle)}</a>
+    </div>
+  </div>
+  <aside class="scope-card" aria-label="${escAttr(g.cardTitle)}">
+    <div class="scope-head">${esc(g.cardTitle)}</div>
+    <ol>
+${g.cardItems.map(t => `      <li>${esc(t)}</li>`).join('\n')}
+    </ol>
+    <div class="scope-foot">${esc(g.cardFoot)}</div>
+  </aside>
+</section>
 
-    ${routeSvg(m.map)}
+<section class="proof2" aria-label="Credentials">
+${g.proof.map(p => `  <div><b class="serif">${esc(p[0])}</b><span>${esc(p[1])}</span></div>`).join('\n')}
+</section>
 
-    <a class="cta-btn" href="#contact">${esc(d.contactLabel)}</a>
-    <a class="cta-secondary" href="${LINKEDIN_URL}" target="_blank" rel="noopener">
-      ${LINKEDIN_ICON}
-      <span>LinkedIn</span>
-    </a>
+<div class="paper paper-wrap">
+<section class="block" id="services">
+  <p class="eyebrow">${esc(g.whatTitle)}</p>
+  <p class="what2">${esc(d.whatIdo)}</p>
+</section>
+
+<section class="block">
+  <p class="eyebrow">${esc(g.whyTitle)}</p>
+  <div class="why-grid">
+${d.diffs.map((item, i) => `    <div class="why"><span class="why-n">0${i + 1}</span><div class="t">${esc(item.t)}</div><div class="b">${esc(item.b)}</div></div>`).join('\n')}
   </div>
 </section>
 
-<section class="what">
-  <div class="what-card">
-    <p>${esc(d.whatIdo)}</p>
-  </div>
+<section class="block" id="process">
+  <p class="eyebrow">${esc(g.processTitle)}</p>
+  <ol class="steps2">
+${g.steps.map((st, i) => `    <li><span class="step-n">0${i + 1}</span><b>${esc(st[0])}</b><span>${esc(st[1])}</span></li>`).join('\n')}
+  </ol>
 </section>
-
-<section class="diffs">
-  <div class="diffs-grid">
-${cards}
+<section class="block">
+  <div class="two-col">
+    <div>
+      <p class="eyebrow">${esc(g.limitsTitle)}</p>
+      <ul class="limits">
+${g.limits.map(t => `        <li>${esc(t)}</li>`).join('\n')}
+      </ul>
+    </div>
+    <div class="firms">
+      <p class="eyebrow">${esc(g.firmsTitle)}</p>
+      <p>${esc(g.firmsText)}</p>
+      <a class="about-link" href="#contact">${esc(d.contactLabel)} →</a>
+    </div>
   </div>
 </section>
 ${casesSection(lang)}
+<section class="block about2${HAS_PORTRAIT ? '' : ' no-photo'}" id="about">
+  ${HAS_PORTRAIT ? `<img class="about-photo" src="/portrait.png" alt="Ariel Martins" width="280" height="320">` : ''}
+  <div>
+    <p class="eyebrow">${esc(g.aboutTitle)}</p>
+    <h2 class="serif">Ariel Martins</h2>
+    <p class="about-text">${esc(d.credential)}</p>
+    <p class="about-text">${esc(g.aboutLine)}</p>
+    <p class="about-text muted">${esc(d.locationLine)}</p>
+    <a class="about-link" href="${LINKEDIN_URL}" target="_blank" rel="noopener">LinkedIn →</a>
+  </div>
+</section>
+
 <section class="contact-section" id="contact">
   <div class="contact-card">
     <h2 class="serif">${esc(d.contactLabel)}</h2>
@@ -500,6 +562,7 @@ ${casesSection(lang)}
   </div>
 </section>
 
+</div>
 <footer>
   <div class="cta serif">${esc(d.cta)}</div>
   <div class="meta">${esc(d.languagesLine)}</div>
@@ -691,7 +754,7 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap());
 fs.writeFileSync(path.join(OUT, 'robots.txt'),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
-for (const asset of ['og-image.png', 'favicon.png', 'favicon.ico', 'google4a21d1780b580084.html']) {
+for (const asset of ['og-image.png', 'favicon.png', 'favicon.ico', 'google4a21d1780b580084.html'].concat(HAS_PORTRAIT ? ['portrait.png'] : [])) {
   fs.copyFileSync(asset, path.join(OUT, asset));
 }
 

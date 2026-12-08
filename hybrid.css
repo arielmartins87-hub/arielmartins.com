@@ -1,0 +1,5 @@
+  /* Variante híbrida: topo e rodapé escuros, miolo claro */
+  .paper { --ink: #211E1A; --body: #322D25; --ink-soft: #4A4438; --muted: #5C5548; --line: #E4DFD5; --line-strong: #CFC7B8; --surface: #FFFFFF; --ivory-card: #FCFBF8; --brass: #8A5A22; --brass-hover: #6E4519; background: #F7F5F0; color: var(--ink); }
+  .paper .case-card { background: #FFFFFF; }
+  .paper .form-submit, .paper .cta-btn { color: #FFFFFF; }
+  .paper-wrap { background: #F7F5F0; padding-bottom: 1px; }

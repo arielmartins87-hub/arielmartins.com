@@ -5,3 +5,6 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # Versão aprovada em 08/12/2026: layout A híbrido, com o texto "ex-Delegado".
+  FORMER = "1"
+  HYBRID = "1"
