@@ -489,6 +489,10 @@ ${g.proof.map(p => `  <div><b class="serif">${esc(p[0])}</b><span>${esc(p[1])}</
 <section class="block" id="services">
   <p class="eyebrow">${esc(g.whatTitle)}</p>
   <p class="what2">${esc(d.whatIdo)}</p>
+  <div class="tiers">
+${g.tiers.map((t, i) => `    <article class="tier"><span class="why-n">0${i + 1}</span><h3 class="serif">${esc(t[0])}</h3><p>${esc(t[1])}</p><div class="tier-time">${esc(t[2])}</div></article>`).join('\n')}
+  </div>
+  <p class="tiers-note">${esc(g.tiersNote)}</p>
 </section>
 
 <section class="block">
@@ -536,8 +540,8 @@ ${casesSection(lang)}
   <div class="contact-card">
     <h2 class="serif">${esc(d.contactLabel)}</h2>
     <p class="lead">${esc(f.lead)}</p>
-    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/${f.thanksPath}">
-      <input type="hidden" name="form-name" value="contact">
+    <form name="contact-${lang}" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/${f.thanksPath}">
+      <input type="hidden" name="form-name" value="contact-${lang}">
       <input type="hidden" name="lang" value="${lang}">
       <p class="hp"><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="field">
