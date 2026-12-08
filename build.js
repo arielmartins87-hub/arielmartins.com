@@ -426,7 +426,7 @@ ${hreflangs}
   description: m.description,
   inLanguage: lang,
   areaServed: { '@type': 'Country', name: 'Brazil' },
-  address: { '@type': 'PostalAddress', addressLocality: 'Brasília', addressRegion: 'DF', addressCountry: 'BR' },
+  address: { '@type': 'PostalAddress', addressCountry: 'BR' },
   knowsLanguage: ['pt', 'en', 'es'],
   founder: { '@type': 'Person', name: 'Ariel Martins', jobTitle: d.role, sameAs: [LINKEDIN_URL], ...(HAS_PORTRAIT ? { image: SITE + '/' + PORTRAIT } : {}) },
   sameAs: [LINKEDIN_URL]
