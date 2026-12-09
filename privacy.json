@@ -4,321 +4,307 @@
     "navLabel": "Privacy",
     "title": "Privacy notice",
     "metaTitle": "Privacy notice — Ariel Martins",
-    "updated": "Last updated: 22 September 2026",
+    "updated": "Last updated: 9 December 2026",
     "back": "Back to the homepage",
     "manage": "Review cookie choice",
     "sections": [
       {
-        "h": "Controller",
+        "h": "Who looks after your data",
         "p": [
-          "This website is operated by Ariel Martins. For any question concerning the processing of your personal data, or to exercise the rights described below, write to <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>."
+          "Ariel Martins, an independent consultant established in Brazil. Questions and requests about your data: <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>. I answer them myself."
         ]
       },
       {
-        "h": "Data you provide through the contact form",
+        "h": "What I collect and why",
         "p": [
-          "The contact form collects your name, your e-mail address, your message and, optionally, your company. This data is used exclusively to assess and answer your enquiry.",
-          "The legal basis is Article 6(1)(b) GDPR — steps taken at your request prior to entering into a contract — and, where no contractual relationship is contemplated, Article 6(1)(f), my legitimate interest in replying to enquiries addressed to me. Providing the data is voluntary; without it, however, I cannot reply."
+          "Through the contact form: your name, e-mail address, message and, if you wish, your company. I use this data only to reply to you and, if we agree on an engagement, to carry it out.",
+          "The hosting provider records technical data for each visit (IP address, date, time, page and browser) to keep the site secure and running."
         ]
       },
       {
-        "h": "Cookies and audience measurement",
+        "h": "Cookies",
         "p": [
-          "No analytics or advertising cookie is placed before you consent. On your first visit a banner lets you accept or refuse; refusing takes a single click and carries no disadvantage.",
-          "If you consent, Google Analytics 4 is loaded to measure how the site is used — pages viewed, approximate origin of the visit, type of device. The legal basis is your consent, Article 6(1)(a) GDPR, which you may withdraw at any time through the link at the foot of every page. Withdrawal does not affect the lawfulness of processing carried out beforehand.",
-          "The record of your own choice is stored in your browser and contains no tracking identifier."
+          "No analytics cookie is set without your permission. If you accept, Google Analytics measures how the site is used (pages viewed, approximate location and type of device). You can change your choice at any time through the link at the foot of every page."
         ]
       },
       {
-        "h": "Server logs",
+        "h": "Data in due diligence engagements",
         "p": [
-          "The hosting provider records, for each request, the IP address, the date and time, the page requested and the browser identification. These records serve the security and stability of the service and are processed on the basis of Article 6(1)(f) GDPR."
+          "In a commissioned engagement, I process data about people linked to the company under review (owners, managers and related parties), taken from public registries, court records, open sources and on-site checks. I use only what the scope requires, deliver it only to the client and keep it for up to five years."
         ]
       },
       {
-        "h": "Recipients and international transfers",
+        "h": "Who else receives the data",
         "p": [
-          "The site is hosted by Netlify, Inc. (United States), which also stores submissions sent through the contact form. E-mail is provided by Zoho Corporation. With your consent, measurement data is processed by Google Ireland Limited.",
-          "As I am established in Brazil, the data you send me is processed there. Transfers outside the European Economic Area for the purpose of answering your enquiry rely on Article 49(1)(b) GDPR — a transfer necessary for the performance of pre-contractual measures taken at your request — and, in the case of the providers named above, on the contractual safeguards each of them offers."
+          "Hosting and contact form: Netlify (United States), which also screens submissions for spam with the Akismet service. E-mail: Zoho. Analytics, only if you accept: Google. Each provides contractual data protection safeguards. I do not sell data or use it for advertising.",
+          "I process your data in Brazil. The European Commission recognises Brazil as providing an adequate level of data protection."
         ]
       },
       {
-        "h": "Retention",
+        "h": "How long I keep it",
         "p": [
-          "Messages received through the form are kept for as long as the enquiry requires and, thereafter, for the period necessary to evidence the exchange — as a rule, no longer than five years. Measurement data is retained for fourteen months. You may request earlier erasure at any time."
+          "Form messages: as long as needed and, as a rule, up to five years, to evidence the exchange. Analytics data: fourteen months. You may ask for earlier deletion."
         ]
       },
       {
         "h": "Your rights",
         "p": [
-          "You have the right to obtain confirmation as to whether your data is being processed and to access it, to have it rectified or erased, to obtain the restriction of processing, to receive it in a portable format, and to object to processing based on legitimate interest. Where processing rests on consent, you may withdraw that consent at any time.",
-          "Requests are addressed to <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a> and answered within one month. You also have the right to lodge a complaint with the supervisory authority of your country of residence."
+          "Under Brazil's data protection law (LGPD), you may ask whether I process your data, access it, correct it, have it deleted or transferred, learn who I share it with, withdraw your consent and object to the processing. Write to <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>; I reply within 15 days. You may also complain to Brazil's data protection authority (ANPD).",
+          "If you live in another country and its law gives you further rights, those apply too: ask at the same address. You may also complain to the data protection authority of your country."
         ]
       },
       {
-        "h": "Changes to this notice",
+        "h": "Changes",
         "p": [
-          "This notice may be updated to reflect changes to the site or to applicable law. The date of the current version appears at the top of this page."
+          "This notice may change. The date of the current version appears at the top of this page."
         ]
       }
     ]
   },
-
   "de": {
     "path": "de/datenschutz/",
     "navLabel": "Datenschutz",
     "title": "Datenschutzerklärung",
     "metaTitle": "Datenschutzerklärung — Ariel Martins",
-    "updated": "Stand: 22. September 2026",
+    "updated": "Stand: 9. Dezember 2026",
     "back": "Zurück zur Startseite",
     "manage": "Cookie-Auswahl ändern",
     "sections": [
       {
-        "h": "Verantwortlicher",
+        "h": "Wer für Ihre Daten verantwortlich ist",
         "p": [
-          "Diese Website wird von Ariel Martins betrieben. Bei Fragen zur Verarbeitung Ihrer personenbezogenen Daten oder zur Ausübung der unten beschriebenen Rechte wenden Sie sich an <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>."
+          "Ariel Martins, unabhängiger Berater mit Sitz in Brasilien. Fragen und Anliegen zu Ihren Daten: <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>. Ich antworte persönlich."
         ]
       },
       {
-        "h": "Daten, die Sie über das Kontaktformular übermitteln",
+        "h": "Was ich erhebe und wozu",
         "p": [
-          "Das Kontaktformular erhebt Ihren Namen, Ihre E-Mail-Adresse, Ihre Nachricht und optional Ihr Unternehmen. Diese Daten werden ausschließlich zur Prüfung und Beantwortung Ihrer Anfrage verwendet.",
-          "Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO — auf Ihre Anfrage hin erfolgende vorvertragliche Maßnahmen — sowie, soweit kein Vertragsverhältnis in Betracht kommt, Art. 6 Abs. 1 lit. f DSGVO, mein berechtigtes Interesse an der Beantwortung an mich gerichteter Anfragen. Die Angabe der Daten ist freiwillig; ohne sie kann ich jedoch nicht antworten."
+          "Über das Kontaktformular: Name, E-Mail-Adresse, Nachricht und, wenn Sie möchten, Ihr Unternehmen. Ich verwende diese Daten nur, um Ihnen zu antworten und, falls wir einen Auftrag vereinbaren, um ihn auszuführen.",
+          "Der Hosting-Anbieter speichert bei jedem Aufruf technische Daten (IP-Adresse, Datum, Uhrzeit, Seite und Browser), um die Website sicher und erreichbar zu halten."
         ]
       },
       {
-        "h": "Cookies und Reichweitenmessung",
+        "h": "Cookies",
         "p": [
-          "Vor Ihrer Einwilligung wird kein Analyse- oder Werbe-Cookie gesetzt. Bei Ihrem ersten Besuch können Sie über ein Banner zustimmen oder ablehnen; die Ablehnung erfordert einen einzigen Klick und ist mit keinerlei Nachteil verbunden.",
-          "Mit Ihrer Einwilligung wird Google Analytics 4 geladen, um die Nutzung der Website zu messen — aufgerufene Seiten, ungefähre Herkunft des Besuchs, Art des Endgeräts. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, die Sie jederzeit über den Link im Fußbereich jeder Seite widerrufen können. Der Widerruf berührt nicht die Rechtmäßigkeit der zuvor erfolgten Verarbeitung.",
-          "Die Aufzeichnung Ihrer eigenen Auswahl wird in Ihrem Browser gespeichert und enthält keine Tracking-Kennung."
+          "Ohne Ihre Zustimmung wird kein Analyse-Cookie gesetzt. Wenn Sie zustimmen, misst Google Analytics die Nutzung der Website (aufgerufene Seiten, ungefährer Standort und Gerätetyp). Sie können Ihre Wahl jederzeit über den Link am Seitenende ändern."
         ]
       },
       {
-        "h": "Server-Logfiles",
+        "h": "Daten in Due-Diligence-Aufträgen",
         "p": [
-          "Der Hosting-Anbieter protokolliert bei jedem Abruf die IP-Adresse, Datum und Uhrzeit, die angeforderte Seite und die Browserkennung. Diese Protokolle dienen der Sicherheit und Stabilität des Dienstes und werden auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeitet."
+          "Im Rahmen eines Auftrags verarbeite ich Daten von Personen, die mit dem geprüften Unternehmen verbunden sind (Gesellschafter, Geschäftsführer und verbundene Parteien), aus öffentlichen Registern, Gerichtsakten, offenen Quellen und Prüfungen vor Ort. Ich verwende nur, was der Auftragsumfang erfordert, übergebe die Ergebnisse nur dem Auftraggeber und bewahre sie höchstens fünf Jahre auf."
         ]
       },
       {
-        "h": "Empfänger und Drittlandübermittlung",
+        "h": "Wer die Daten außerdem erhält",
         "p": [
-          "Die Website wird von Netlify, Inc. (Vereinigte Staaten) gehostet, wo auch die über das Kontaktformular eingehenden Nachrichten gespeichert werden. Der E-Mail-Dienst wird von der Zoho Corporation bereitgestellt. Mit Ihrer Einwilligung werden Messdaten von Google Ireland Limited verarbeitet.",
-          "Da ich in Brasilien ansässig bin, werden die von Ihnen übermittelten Daten dort verarbeitet. Übermittlungen außerhalb des Europäischen Wirtschaftsraums zum Zweck der Beantwortung Ihrer Anfrage stützen sich auf Art. 49 Abs. 1 lit. b DSGVO — eine zur Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage hin erforderliche Übermittlung — und, im Fall der genannten Anbieter, auf die von diesen jeweils bereitgestellten vertraglichen Garantien."
+          "Hosting und Formular: Netlify (USA), das Einsendungen zudem mit dem Dienst Akismet auf Spam prüft. E-Mail: Zoho. Reichweitenmessung, nur mit Ihrer Zustimmung: Google. Alle bieten vertragliche Datenschutzgarantien. Ich verkaufe keine Daten und nutze sie nicht für Werbung.",
+          "Ich verarbeite Ihre Daten in Brasilien. Die Europäische Kommission erkennt an, dass Brasilien ein angemessenes Datenschutzniveau bietet."
         ]
       },
       {
         "h": "Speicherdauer",
         "p": [
-          "Über das Formular eingegangene Nachrichten werden so lange aufbewahrt, wie die Anfrage es erfordert, und danach für den zur Nachweisführung erforderlichen Zeitraum — in der Regel nicht länger als fünf Jahre. Messdaten werden vierzehn Monate lang gespeichert. Sie können jederzeit eine frühere Löschung verlangen."
+          "Formularnachrichten: so lange wie nötig und in der Regel bis zu fünf Jahre, um den Kontakt belegen zu können. Messdaten: vierzehn Monate. Sie können eine frühere Löschung verlangen."
         ]
       },
       {
         "h": "Ihre Rechte",
         "p": [
-          "Sie haben das Recht auf Auskunft darüber, ob Ihre Daten verarbeitet werden, sowie auf Zugang zu diesen Daten, auf Berichtigung oder Löschung, auf Einschränkung der Verarbeitung, auf Datenübertragbarkeit und auf Widerspruch gegen eine auf berechtigtem Interesse beruhende Verarbeitung. Beruht die Verarbeitung auf einer Einwilligung, können Sie diese jederzeit widerrufen.",
-          "Anträge richten Sie an <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>; sie werden innerhalb eines Monats beantwortet. Ihnen steht zudem das Recht zu, sich bei der Aufsichtsbehörde Ihres Wohnsitzlandes zu beschweren."
+          "Nach dem brasilianischen Datenschutzgesetz (LGPD) können Sie erfahren, ob ich Ihre Daten verarbeite, Auskunft erhalten, Berichtigung, Löschung oder Übertragung verlangen, erfahren, an wen ich sie weitergebe, Ihre Einwilligung widerrufen und der Verarbeitung widersprechen. Schreiben Sie an <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>; ich antworte innerhalb von 15 Tagen. Sie können sich auch bei der brasilianischen Datenschutzbehörde (ANPD) beschweren.",
+          "Wenn Sie in einem anderen Land leben und dessen Recht Ihnen weitere Rechte gewährt, gelten auch diese: Wenden Sie sich an dieselbe Adresse. Sie können sich zudem bei der Datenschutzbehörde Ihres Landes beschweren."
         ]
       },
       {
-        "h": "Änderungen dieser Erklärung",
+        "h": "Änderungen",
         "p": [
-          "Diese Erklärung kann aktualisiert werden, um Änderungen der Website oder der geltenden Rechtslage abzubilden. Das Datum der aktuellen Fassung finden Sie oben auf dieser Seite."
+          "Diese Erklärung kann sich ändern. Das Datum der aktuellen Fassung steht oben auf dieser Seite."
         ]
       }
     ]
   },
-
   "fr": {
     "path": "fr/confidentialite/",
     "navLabel": "Confidentialité",
     "title": "Politique de confidentialité",
     "metaTitle": "Politique de confidentialité — Ariel Martins",
-    "updated": "Dernière mise à jour : 22 septembre 2026",
+    "updated": "Dernière mise à jour : 9 décembre 2026",
     "back": "Retour à l'accueil",
     "manage": "Modifier le choix relatif aux cookies",
     "sections": [
       {
-        "h": "Responsable du traitement",
+        "h": "Qui s’occupe de vos données",
         "p": [
-          "Ce site est exploité par Ariel Martins. Pour toute question relative au traitement de vos données à caractère personnel, ou pour exercer les droits décrits ci-dessous, écrivez à <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>."
+          "Ariel Martins, consultant indépendant établi au Brésil. Questions et demandes concernant vos données : <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>. J’y réponds personnellement."
         ]
       },
       {
-        "h": "Données transmises via le formulaire de contact",
+        "h": "Ce que je collecte et pourquoi",
         "p": [
-          "Le formulaire de contact recueille votre nom, votre adresse électronique, votre message et, facultativement, votre entreprise. Ces données servent exclusivement à examiner et à répondre à votre demande.",
-          "La base légale est l'article 6, paragraphe 1, point b), du RGPD — mesures précontractuelles prises à votre demande — et, lorsque aucune relation contractuelle n'est envisagée, l'article 6, paragraphe 1, point f), mon intérêt légitime à répondre aux demandes qui me sont adressées. La communication de ces données est facultative ; sans elles, je ne peux toutefois pas vous répondre."
+          "Par le formulaire : nom, adresse e-mail, message et, si vous le souhaitez, votre entreprise. J’utilise ces données uniquement pour vous répondre et, si nous convenons d’une mission, pour la réaliser.",
+          "L’hébergeur enregistre des données techniques à chaque visite (adresse IP, date, heure, page et navigateur) pour assurer la sécurité et le bon fonctionnement du site."
         ]
       },
       {
-        "h": "Cookies et mesure d'audience",
+        "h": "Cookies",
         "p": [
-          "Aucun cookie de mesure ou de publicité n'est déposé avant votre consentement. Lors de votre première visite, une bannière vous permet d'accepter ou de refuser ; le refus se fait en un seul clic et n'entraîne aucun désavantage.",
-          "Si vous consentez, Google Analytics 4 est chargé afin de mesurer l'utilisation du site — pages consultées, origine approximative de la visite, type d'appareil. La base légale est votre consentement, au titre de l'article 6, paragraphe 1, point a), du RGPD, que vous pouvez retirer à tout moment au moyen du lien figurant en bas de chaque page. Le retrait ne remet pas en cause la licéité du traitement effectué auparavant.",
-          "L'enregistrement de votre choix est conservé dans votre navigateur et ne contient aucun identifiant de suivi."
+          "Aucun cookie de mesure n’est déposé sans votre accord. Si vous acceptez, Google Analytics mesure l’utilisation du site (pages vues, localisation approximative et type d’appareil). Vous pouvez modifier votre choix à tout moment grâce au lien en bas de chaque page."
         ]
       },
       {
-        "h": "Journaux du serveur",
+        "h": "Données traitées dans les missions de due diligence",
         "p": [
-          "L'hébergeur enregistre, pour chaque requête, l'adresse IP, la date et l'heure, la page demandée et l'identification du navigateur. Ces journaux servent à la sécurité et à la stabilité du service et sont traités sur le fondement de l'article 6, paragraphe 1, point f), du RGPD."
+          "Dans le cadre d’une mission, je traite des données concernant des personnes liées à la société examinée (associés, dirigeants et parties liées), issues de registres publics, de dossiers judiciaires, de sources ouvertes et de vérifications sur place. Je n’utilise que ce que le périmètre exige, je ne les remets qu’au client et je les conserve au maximum cinq ans."
         ]
       },
       {
-        "h": "Destinataires et transferts hors Union européenne",
+        "h": "Qui d’autre reçoit les données",
         "p": [
-          "Le site est hébergé par Netlify, Inc. (États-Unis), qui conserve également les messages envoyés via le formulaire. Le service de messagerie est fourni par Zoho Corporation. Avec votre consentement, les données de mesure sont traitées par Google Ireland Limited.",
-          "Étant établi au Brésil, je traite dans ce pays les données que vous m'adressez. Les transferts hors de l'Espace économique européen aux fins de répondre à votre demande reposent sur l'article 49, paragraphe 1, point b), du RGPD — transfert nécessaire à l'exécution de mesures précontractuelles prises à votre demande — et, s'agissant des prestataires cités, sur les garanties contractuelles que chacun d'eux offre."
+          "Hébergement et formulaire : Netlify (États-Unis), qui filtre aussi le spam avec le service Akismet. E-mail : Zoho. Mesure d’audience, seulement si vous l’acceptez : Google. Chacun offre des garanties contractuelles de protection des données. Je ne vends pas de données et ne les utilise pas à des fins publicitaires.",
+          "Je traite vos données au Brésil. La Commission européenne reconnaît que le Brésil assure un niveau de protection des données adéquat."
         ]
       },
       {
         "h": "Durée de conservation",
         "p": [
-          "Les messages reçus via le formulaire sont conservés aussi longtemps que la demande l'exige, puis pendant la durée nécessaire à en conserver la preuve — en principe, pas au-delà de cinq ans. Les données de mesure sont conservées quatorze mois. Vous pouvez demander une suppression anticipée à tout moment."
+          "Messages du formulaire : le temps nécessaire et, en règle générale, jusqu’à cinq ans, pour garder trace de l’échange. Données de mesure : quatorze mois. Vous pouvez demander leur suppression plus tôt."
         ]
       },
       {
         "h": "Vos droits",
         "p": [
-          "Vous disposez du droit d'obtenir la confirmation que vos données sont traitées et d'y accéder, d'en demander la rectification ou l'effacement, d'obtenir la limitation du traitement, de les recevoir dans un format portable, et de vous opposer à un traitement fondé sur l'intérêt légitime. Lorsque le traitement repose sur le consentement, vous pouvez le retirer à tout moment.",
-          "Les demandes sont adressées à <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a> et traitées dans un délai d'un mois. Vous avez également le droit d'introduire une réclamation auprès de l'autorité de contrôle de votre pays de résidence — en France, la CNIL."
+          "Selon la loi brésilienne sur la protection des données (LGPD), vous pouvez savoir si je traite vos données, y accéder, les faire rectifier, effacer ou transférer, savoir avec qui je les partage, retirer votre consentement et vous opposer au traitement. Écrivez à <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a> ; je réponds sous 15 jours. Vous pouvez aussi saisir l’autorité brésilienne de protection des données (ANPD).",
+          "Si vous résidez dans un autre pays et que sa loi vous accorde d’autres droits, ils s’appliquent également : adressez votre demande à la même adresse. Vous pouvez aussi saisir l’autorité de protection des données de votre pays."
         ]
       },
       {
-        "h": "Modifications de la présente politique",
+        "h": "Modifications",
         "p": [
-          "La présente politique peut être mise à jour pour refléter des évolutions du site ou du droit applicable. La date de la version en vigueur figure en haut de cette page."
+          "Cette politique peut évoluer. La date de la version en vigueur figure en haut de cette page."
         ]
       }
     ]
   },
-
   "es": {
     "path": "es/privacidad/",
     "navLabel": "Privacidad",
     "title": "Política de privacidad",
     "metaTitle": "Política de privacidad — Ariel Martins",
-    "updated": "Última actualización: 22 de septiembre de 2026",
+    "updated": "Última actualización: 9 de diciembre de 2026",
     "back": "Volver al inicio",
     "manage": "Modificar la elección sobre cookies",
     "sections": [
       {
-        "h": "Responsable del tratamiento",
+        "h": "Quién se ocupa de sus datos",
         "p": [
-          "Este sitio web es gestionado por Ariel Martins. Para cualquier consulta relativa al tratamiento de sus datos personales, o para ejercer los derechos descritos más abajo, escriba a <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>."
+          "Ariel Martins, consultor independiente establecido en Brasil. Dudas y solicitudes sobre sus datos: <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>. Respondo personalmente."
         ]
       },
       {
-        "h": "Datos facilitados mediante el formulario de contacto",
+        "h": "Qué recojo y para qué",
         "p": [
-          "El formulario de contacto recoge su nombre, su dirección de correo electrónico, su mensaje y, de forma opcional, su empresa. Estos datos se utilizan exclusivamente para evaluar y responder a su consulta.",
-          "La base jurídica es el artículo 6.1.b) del RGPD — medidas precontractuales adoptadas a petición suya — y, cuando no se contemple una relación contractual, el artículo 6.1.f), mi interés legítimo en responder a las consultas que se me dirigen. Facilitar los datos es voluntario; sin ellos, no obstante, no puedo responderle."
+          "A través del formulario: nombre, correo electrónico, mensaje y, si lo desea, su empresa. Uso estos datos solo para responderle y, si acordamos un encargo, para llevarlo a cabo.",
+          "El proveedor de alojamiento registra datos técnicos de cada visita (dirección IP, fecha, hora, página y navegador) para mantener el sitio seguro y en funcionamiento."
         ]
       },
       {
-        "h": "Cookies y medición de audiencia",
+        "h": "Cookies",
         "p": [
-          "No se instala ninguna cookie de medición o publicidad antes de su consentimiento. En su primera visita, un aviso le permite aceptar o rechazar; rechazar requiere un solo clic y no conlleva desventaja alguna.",
-          "Si usted consiente, se carga Google Analytics 4 para medir el uso del sitio: páginas consultadas, origen aproximado de la visita y tipo de dispositivo. La base jurídica es su consentimiento, conforme al artículo 6.1.a) del RGPD, que puede retirar en cualquier momento mediante el enlace situado al pie de cada página. La retirada no afecta a la licitud del tratamiento realizado con anterioridad.",
-          "El registro de su elección se almacena en su navegador y no contiene ningún identificador de seguimiento."
+          "No se instala ninguna cookie de medición sin su permiso. Si acepta, Google Analytics mide el uso del sitio (páginas vistas, ubicación aproximada y tipo de dispositivo). Puede cambiar su elección en cualquier momento con el enlace al pie de cada página."
         ]
       },
       {
-        "h": "Registros del servidor",
+        "h": "Datos en encargos de due diligence",
         "p": [
-          "El proveedor de alojamiento registra, en cada solicitud, la dirección IP, la fecha y la hora, la página solicitada y la identificación del navegador. Estos registros sirven a la seguridad y estabilidad del servicio y se tratan sobre la base del artículo 6.1.f) del RGPD."
+          "En un encargo contratado, trato datos de personas vinculadas a la empresa analizada (socios, administradores y partes vinculadas), obtenidos de registros públicos, expedientes judiciales, fuentes abiertas y verificaciones in situ. Uso solo lo que exige el alcance, lo entrego únicamente al cliente y lo conservo hasta cinco años."
         ]
       },
       {
-        "h": "Destinatarios y transferencias internacionales",
+        "h": "Quién más recibe los datos",
         "p": [
-          "El sitio está alojado por Netlify, Inc. (Estados Unidos), que también conserva los mensajes enviados a través del formulario. El servicio de correo electrónico lo presta Zoho Corporation. Con su consentimiento, los datos de medición son tratados por Google Ireland Limited.",
-          "Al estar establecido en Brasil, trato en ese país los datos que usted me envía. Las transferencias fuera del Espacio Económico Europeo con la finalidad de responder a su consulta se amparan en el artículo 49.1.b) del RGPD — transferencia necesaria para la ejecución de medidas precontractuales adoptadas a petición suya — y, en el caso de los proveedores mencionados, en las garantías contractuales que cada uno de ellos ofrece."
+          "Alojamiento y formulario: Netlify (Estados Unidos), que además filtra el spam con el servicio Akismet. Correo electrónico: Zoho. Medición, solo si usted acepta: Google. Cada uno ofrece garantías contractuales de protección de datos. No vendo datos ni los uso para publicidad.",
+          "Trato sus datos en Brasil. La Comisión Europea reconoce que Brasil ofrece un nivel adecuado de protección de datos."
         ]
       },
       {
-        "h": "Plazo de conservación",
+        "h": "Cuánto tiempo los conservo",
         "p": [
-          "Los mensajes recibidos a través del formulario se conservan durante el tiempo que la consulta requiera y, después, durante el plazo necesario para acreditar el intercambio — por regla general, no más de cinco años. Los datos de medición se conservan catorce meses. Puede solicitar su supresión anticipada en cualquier momento."
+          "Mensajes del formulario: el tiempo necesario y, por regla general, hasta cinco años, para acreditar el contacto. Datos de medición: catorce meses. Puede pedir que se borren antes."
         ]
       },
       {
         "h": "Sus derechos",
         "p": [
-          "Tiene derecho a obtener confirmación de si sus datos están siendo tratados y a acceder a ellos, a solicitar su rectificación o supresión, a obtener la limitación del tratamiento, a recibirlos en un formato portátil y a oponerse al tratamiento basado en el interés legítimo. Cuando el tratamiento se base en el consentimiento, puede retirarlo en cualquier momento.",
-          "Las solicitudes se dirigen a <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a> y se atienden en el plazo de un mes. Asimismo, tiene derecho a presentar una reclamación ante la autoridad de control de su país de residencia — en España, la AEPD."
+          "Según la ley brasileña de protección de datos (LGPD), usted puede saber si trato sus datos, acceder a ellos, corregirlos, pedir que se borren o se transfieran, saber con quién los comparto, retirar su consentimiento y oponerse al tratamiento. Escriba a <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>; respondo en un plazo de 15 días. También puede presentar una reclamación ante la autoridad brasileña de protección de datos (ANPD).",
+          "Si vive en otro país y su ley le reconoce otros derechos, también se aplican: solicítelos en la misma dirección. También puede reclamar ante la autoridad de protección de datos de su país."
         ]
       },
       {
-        "h": "Modificaciones de esta política",
+        "h": "Cambios",
         "p": [
-          "Esta política puede actualizarse para reflejar cambios en el sitio o en la normativa aplicable. La fecha de la versión vigente figura al comienzo de esta página."
+          "Esta política puede cambiar. La fecha de la versión vigente figura al principio de esta página."
         ]
       }
     ]
   },
-
   "pt": {
     "path": "pt/privacidade/",
     "navLabel": "Privacidade",
     "title": "Política de privacidade",
     "metaTitle": "Política de privacidade — Ariel Martins",
-    "updated": "Última atualização: 22 de setembro de 2026",
+    "updated": "Última atualização: 9 de dezembro de 2026",
     "back": "Voltar ao início",
     "manage": "Rever escolha sobre cookies",
     "sections": [
       {
-        "h": "Controlador",
+        "h": "Quem cuida dos seus dados",
         "p": [
-          "Este site é mantido por Ariel Martins. Para qualquer questão relativa ao tratamento dos seus dados pessoais, ou para exercer os direitos descritos abaixo, escreva para <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>."
+          "Ariel Martins, consultor independente estabelecido no Brasil. Dúvidas e pedidos sobre seus dados: <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>. Eu mesmo respondo."
         ]
       },
       {
-        "h": "Dados fornecidos pelo formulário de contato",
+        "h": "O que coleto e por quê",
         "p": [
-          "O formulário de contato coleta seu nome, seu endereço de e-mail, sua mensagem e, opcionalmente, sua empresa. Esses dados são utilizados exclusivamente para avaliar e responder à sua solicitação.",
-          "A base legal é o art. 7º, V, da Lei 13.709/2018 (LGPD) — execução de procedimentos preliminares relacionados a contrato, a pedido do titular — e, quando não se cogite relação contratual, o art. 7º, IX, legítimo interesse em responder às solicitações que me são dirigidas. Para titulares na União Europeia, correspondem ao art. 6(1)(b) e ao art. 6(1)(f) do RGPD. O fornecimento dos dados é facultativo; sem eles, porém, não é possível responder."
+          "Pelo formulário: nome, e-mail, mensagem e, se você quiser, a empresa. Uso esses dados só para responder ao seu contato e, se fecharmos um trabalho, para executá-lo.",
+          "O provedor de hospedagem registra dados técnicos de cada acesso (endereço IP, data, hora, página e navegador), para manter o site seguro e no ar."
         ]
       },
       {
-        "h": "Cookies e medição de audiência",
+        "h": "Cookies",
         "p": [
-          "Nenhum cookie de medição ou publicidade é instalado antes do seu consentimento. Na primeira visita, um aviso permite aceitar ou recusar; recusar exige um único clique e não acarreta qualquer desvantagem.",
-          "Havendo consentimento, o Google Analytics 4 é carregado para medir o uso do site — páginas visitadas, origem aproximada da visita e tipo de dispositivo. A base legal é o seu consentimento, nos termos do art. 7º, I, da LGPD e do art. 6(1)(a) do RGPD, que pode ser retirado a qualquer momento pelo link no rodapé de todas as páginas. A retirada não afeta a licitude do tratamento realizado anteriormente.",
-          "O registro da sua escolha fica armazenado no seu navegador e não contém qualquer identificador de rastreamento."
+          "Nenhum cookie de medição é instalado sem a sua permissão. Se você aceitar, o Google Analytics mede o uso do site (páginas vistas, origem aproximada e tipo de aparelho). Você pode mudar a escolha a qualquer momento pelo link no rodapé."
         ]
       },
       {
-        "h": "Registros de servidor",
+        "h": "Dados em trabalhos de due diligence",
         "p": [
-          "O provedor de hospedagem registra, a cada requisição, o endereço IP, a data e a hora, a página solicitada e a identificação do navegador. Esses registros servem à segurança e à estabilidade do serviço e são tratados com fundamento no legítimo interesse."
+          "Num trabalho contratado, trato dados de pessoas ligadas à empresa analisada (sócios, administradores e partes relacionadas), obtidos em registros públicos, processos judiciais, fontes abertas e verificações no local. Uso apenas o que o escopo exige, entrego só ao cliente e guardo por até cinco anos."
         ]
       },
       {
-        "h": "Destinatários e transferências internacionais",
+        "h": "Quem mais recebe os dados",
         "p": [
-          "O site é hospedado pela Netlify, Inc. (Estados Unidos), que também armazena as mensagens enviadas pelo formulário. O serviço de e-mail é prestado pela Zoho Corporation. Mediante consentimento, os dados de medição são tratados pela Google Ireland Limited.",
-          "Por estar estabelecido no Brasil, trato neste país os dados que você me envia. As transferências para fora do Espaço Econômico Europeu com a finalidade de responder à sua solicitação amparam-se no art. 49(1)(b) do RGPD — transferência necessária à execução de medidas pré-contratuais adotadas a seu pedido — e, no caso dos prestadores citados, nas garantias contratuais oferecidas por cada um deles."
+          "Hospedagem e formulário: Netlify (Estados Unidos), que também filtra spam com o serviço Akismet. E-mail: Zoho. Medição, só se você aceitar: Google. Cada um oferece garantias contratuais de proteção. Não vendo dados nem os uso para publicidade.",
+          "Eu trato os seus dados no Brasil. A Comissão Europeia reconhece o Brasil como país com proteção de dados adequada."
         ]
       },
       {
-        "h": "Prazo de conservação",
+        "h": "Por quanto tempo",
         "p": [
-          "As mensagens recebidas pelo formulário são conservadas pelo tempo que a solicitação exigir e, depois, pelo prazo necessário para comprovar o contato — em regra, não superior a cinco anos. Os dados de medição são conservados por catorze meses. A exclusão antecipada pode ser solicitada a qualquer momento."
+          "Mensagens do formulário: pelo tempo necessário e, em regra, por até cinco anos, para comprovar o contato. Dados de medição: catorze meses. Você pode pedir a exclusão antes."
         ]
       },
       {
         "h": "Seus direitos",
         "p": [
-          "Você tem direito a obter confirmação sobre o tratamento dos seus dados e a acessá-los, a solicitar correção ou eliminação, a obter a limitação do tratamento, a recebê-los em formato portável e a opor-se a tratamento fundado em legítimo interesse. Quando o tratamento se basear em consentimento, este pode ser retirado a qualquer momento.",
-          "As solicitações devem ser dirigidas a <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a> e são respondidas no prazo de um mês. Você também tem o direito de apresentar reclamação à autoridade competente — no Brasil, a ANPD; na União Europeia, a autoridade de controle do seu país de residência."
+          "Pela Lei Geral de Proteção de Dados (LGPD), você pode saber se trato seus dados, acessá-los, corrigi-los, pedir que sejam apagados ou transferidos, saber com quem os compartilho, retirar o consentimento e se opor ao tratamento. Escreva para <a href=\"mailto:ariel@arielmartins.com\">ariel@arielmartins.com</a>; respondo em até 15 dias. Você também pode reclamar à ANPD.",
+          "Se você mora em outro país e a lei de lá lhe garante outros direitos, eles também valem: peça pelo mesmo e-mail. Você pode ainda reclamar à autoridade de proteção de dados do seu país."
         ]
       },
       {
-        "h": "Alterações desta política",
+        "h": "Mudanças",
         "p": [
-          "Esta política pode ser atualizada para refletir mudanças no site ou na legislação aplicável. A data da versão vigente consta no início desta página."
+          "Esta política pode mudar. A data da versão atual aparece no topo da página."
         ]
       }
     ]

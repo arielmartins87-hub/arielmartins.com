@@ -59,10 +59,10 @@
   "aboutLine": "You speak directly with the person who runs your case, from the first call to the final report.",
   "limitsTitle": "Sources and limits",
   "limits": [
-   "I work only from lawful sources, mainly open sources and Brazilian public registries (land, company, civil-registry and unpaid-debt records), with on-site checks when needed. No access to police or other restricted government systems.",
+   "I work only from lawful sources, mainly open sources and Brazilian public registries (land, company, civil-registry and unpaid-debt records), with on-site checks when needed.",
    "Confidential by default, with an NDA on request and a conflict-of-interest check before every engagement.",
    "Factual intelligence, not legal advice. When a legal opinion is needed, I work alongside licensed counsel.",
-   "Personal data handled in line with Brazil’s data protection law (LGPD) and, where applicable, the EU GDPR.",
+   "Personal data handled in line with Brazil’s data protection law (LGPD) and, where it applies, the data protection law of your country.",
    "All work is conducted in accordance with applicable laws and professional standards."
   ],
   "firmsTitle": "For investigation firms",
@@ -153,10 +153,10 @@
   "aboutLine": "Você fala diretamente com quem conduz o seu caso, da primeira conversa ao relatório final.",
   "limitsTitle": "Fontes e limites",
   "limits": [
-   "Trabalho apenas com fontes lícitas, sobretudo fontes abertas e registros públicos brasileiros (imóveis, empresas, registro civil e protestos), com verificação presencial quando necessário. Sem acesso a sistemas policiais ou outros sistemas governamentais restritos.",
+   "Trabalho apenas com fontes lícitas, sobretudo fontes abertas e registros públicos brasileiros (imóveis, empresas, registro civil e protestos), com verificação presencial quando necessário.",
    "Confidencialidade por padrão, com acordo de confidencialidade (NDA) quando solicitado e checagem de conflito de interesses antes de cada trabalho.",
    "Inteligência factual, não consultoria jurídica. Quando é preciso um parecer jurídico, trabalho em parceria com advogados habilitados.",
-   "Dados pessoais tratados conforme a LGPD e o GDPR europeu.",
+   "Dados pessoais tratados conforme a LGPD e, quando aplicável, a lei de proteção de dados do seu país.",
    "Todo o trabalho é realizado em conformidade com as leis e normas profissionais aplicáveis."
   ],
   "firmsTitle": "Para empresas de investigação",
@@ -247,10 +247,10 @@
   "aboutLine": "Usted habla directamente con la persona a cargo de su caso, desde la primera llamada hasta el informe final.",
   "limitsTitle": "Fuentes y límites",
   "limits": [
-   "Trabajo solo con fuentes lícitas, principalmente fuentes abiertas y registros públicos brasileños (inmuebles, sociedades, registro civil e impagos), con verificación in situ cuando hace falta. Sin acceso a sistemas policiales ni a otros sistemas gubernamentales restringidos.",
+   "Trabajo solo con fuentes lícitas, principalmente fuentes abiertas y registros públicos brasileños (inmuebles, sociedades, registro civil e impagos), con verificación in situ cuando hace falta.",
    "Confidencialidad por defecto, con acuerdo de confidencialidad (NDA) a solicitud y verificación de conflictos de intereses antes de cada encargo.",
    "Inteligencia factual, no asesoramiento jurídico. Cuando se requiere un dictamen jurídico, colaboro con abogados habilitados.",
-   "Datos personales tratados conforme a la ley brasileña de protección de datos (LGPD) y, cuando corresponda, al RGPD de la UE.",
+   "Datos personales tratados conforme a la ley brasileña de protección de datos (LGPD) y, cuando corresponda, a la ley de protección de datos de su país.",
    "Todo el trabajo se lleva a cabo de conformidad con la legislación aplicable y las normas profesionales."
   ],
   "firmsTitle": "Para empresas de investigación",
@@ -341,10 +341,10 @@
   "aboutLine": "Vous échangez directement avec la personne qui mène votre dossier, du premier appel au rapport final.",
   "limitsTitle": "Sources et limites",
   "limits": [
-   "Je travaille uniquement avec des sources licites, surtout des sources ouvertes et des registres publics brésiliens (foncier, sociétés, état civil et impayés), avec vérification sur place si nécessaire. Aucun accès aux systèmes de la police ni à d’autres systèmes publics à accès restreint.",
+   "Je travaille uniquement avec des sources licites, surtout des sources ouvertes et des registres publics brésiliens (foncier, sociétés, état civil et impayés), avec vérification sur place si nécessaire.",
    "Confidentialité par défaut, avec accord de confidentialité (NDA) sur demande et vérification des conflits d’intérêts avant chaque mission.",
    "Renseignement factuel, pas de conseil juridique. Lorsqu’un avis juridique est nécessaire, je travaille avec un avocat habilité.",
-   "Données personnelles traitées conformément à la loi brésilienne sur la protection des données (LGPD) et, le cas échéant, au RGPD de l’UE.",
+   "Données personnelles traitées conformément à la loi brésilienne sur la protection des données (LGPD) et, le cas échéant, à la loi de protection des données de votre pays.",
    "Toutes les missions sont menées dans le respect de la législation en vigueur et des normes professionnelles applicables."
   ],
   "firmsTitle": "Pour les cabinets d’enquête",
@@ -435,10 +435,10 @@
   "aboutLine": "Sie sprechen vom ersten Gespräch bis zum Abschlussbericht direkt mit der Person, die Ihren Fall bearbeitet.",
   "limitsTitle": "Quellen und Grenzen",
   "limits": [
-   "Ich arbeite ausschließlich mit rechtmäßigen Quellen, vor allem offenen Quellen und öffentlichen brasilianischen Registern (Grundbuch, Handelsregister, Personenstandsregister und Schuldnerverzeichnisse), bei Bedarf mit Prüfungen vor Ort. Kein Zugriff auf polizeiliche oder andere geschützte staatliche Systeme.",
+   "Ich arbeite ausschließlich mit rechtmäßigen Quellen, vor allem offenen Quellen und öffentlichen brasilianischen Registern (Grundbuch, Handelsregister, Personenstandsregister und Schuldnerverzeichnisse), bei Bedarf mit Prüfungen vor Ort.",
    "Standardmäßig vertraulich, auf Wunsch mit Geheimhaltungsvereinbarung (NDA) und Prüfung auf Interessenkonflikte vor jedem Auftrag.",
    "Faktenbasierte Recherche, keine Rechtsberatung. Wenn ein Rechtsgutachten nötig ist, arbeite ich mit zugelassenen Anwälten zusammen.",
-   "Personenbezogene Daten werden gemäß dem brasilianischen Datenschutzgesetz (LGPD) und, soweit anwendbar, der EU-DSGVO verarbeitet.",
+   "Personenbezogene Daten werden gemäß dem brasilianischen Datenschutzgesetz (LGPD) und, soweit anwendbar, dem Datenschutzrecht Ihres Landes verarbeitet.",
    "Alle Tätigkeiten werden in Übereinstimmung mit den geltenden Gesetzen und beruflichen Standards durchgeführt."
   ],
   "firmsTitle": "Für Ermittlungsbüros",
