@@ -11,7 +11,7 @@
   "cardItems": [
    "Ownership and ultimate beneficial owners",
    "Related parties and corporate links",
-   "Litigation, sanctions and PEP screening",
+   "Litigation, sanctions and politically exposed person (PEP) screening",
    "Market reputation and adverse media in Portuguese",
    "On-site verification, when needed"
   ],
@@ -59,10 +59,10 @@
   "aboutLine": "You speak directly with the person who runs your case, from the first call to the final report.",
   "limitsTitle": "Sources and limits",
   "limits": [
-   "I work only from lawful sources, mainly open sources and Brazilian public registries (land, company, civil and debt records), with on-site checks when needed. No access to police or other restricted government systems.",
+   "I work only from lawful sources, mainly open sources and Brazilian public registries (land, company, civil-registry and unpaid-debt records), with on-site checks when needed. No access to police or other restricted government systems.",
    "Confidential by default, with an NDA on request and a conflict-of-interest check before every engagement.",
    "Factual intelligence, not legal advice. When a legal opinion is needed, I work alongside licensed counsel.",
-   "Personal data handled in line with Brazil’s LGPD and the EU GDPR.",
+   "Personal data handled in line with Brazil’s data protection law (LGPD) and, where applicable, the EU GDPR.",
    "All work is conducted in accordance with applicable laws and professional standards."
   ],
   "firmsTitle": "For investigation firms",
@@ -105,7 +105,7 @@
   "cardItems": [
    "Sócios e beneficiários finais",
    "Partes relacionadas e vínculos societários",
-   "Processos, sanções e triagem de PEPs",
+   "Processos, sanções e checagem de pessoas politicamente expostas (PEPs)",
    "Reputação no mercado e notícias negativas na imprensa",
    "Verificação presencial, quando necessária"
   ],
@@ -199,7 +199,7 @@
   "cardItems": [
    "Titularidad y beneficiarios finales",
    "Partes vinculadas y vínculos societarios",
-   "Litigios, sanciones y verificación de PEP",
+   "Litigios, sanciones y verificación de personas expuestas políticamente (PEP)",
    "Reputación en el mercado y prensa negativa en portugués",
    "Verificación in situ, cuando sea necesaria"
   ],
@@ -247,10 +247,10 @@
   "aboutLine": "Usted habla directamente con la persona a cargo de su caso, desde la primera llamada hasta el informe final.",
   "limitsTitle": "Fuentes y límites",
   "limits": [
-   "Trabajo solo con fuentes lícitas, principalmente fuentes abiertas y registros públicos brasileños (inmuebles, empresas, registro civil y deudas), con verificación in situ cuando hace falta. Sin acceso a sistemas policiales ni a otros sistemas gubernamentales restringidos.",
+   "Trabajo solo con fuentes lícitas, principalmente fuentes abiertas y registros públicos brasileños (inmuebles, sociedades, registro civil e impagos), con verificación in situ cuando hace falta. Sin acceso a sistemas policiales ni a otros sistemas gubernamentales restringidos.",
    "Confidencialidad por defecto, con acuerdo de confidencialidad (NDA) a solicitud y verificación de conflictos de intereses antes de cada encargo.",
    "Inteligencia factual, no asesoramiento jurídico. Cuando se requiere un dictamen jurídico, colaboro con abogados habilitados.",
-   "Datos personales tratados conforme a la LGPD de Brasil y el RGPD de la UE.",
+   "Datos personales tratados conforme a la ley brasileña de protección de datos (LGPD) y, cuando corresponda, al RGPD de la UE.",
    "Todo el trabajo se lleva a cabo de conformidad con la legislación aplicable y las normas profesionales."
   ],
   "firmsTitle": "Para empresas de investigación",
@@ -293,7 +293,7 @@
   "cardItems": [
    "Actionnariat et bénéficiaires effectifs",
    "Parties liées et liens entre sociétés",
-   "Litiges, sanctions et vérification PPE",
+   "Litiges, sanctions et contrôle des personnes politiquement exposées (PPE)",
    "Réputation sur le marché et presse négative en portugais",
    "Vérification sur place, si nécessaire"
   ],
@@ -341,10 +341,10 @@
   "aboutLine": "Vous échangez directement avec la personne qui mène votre dossier, du premier appel au rapport final.",
   "limitsTitle": "Sources et limites",
   "limits": [
-   "Je travaille uniquement avec des sources licites, surtout des sources ouvertes et des registres publics brésiliens (immobilier, sociétés, état civil et dettes), avec vérification sur place si nécessaire. Aucun accès aux systèmes de la police ni à d’autres systèmes publics à accès restreint.",
+   "Je travaille uniquement avec des sources licites, surtout des sources ouvertes et des registres publics brésiliens (foncier, sociétés, état civil et impayés), avec vérification sur place si nécessaire. Aucun accès aux systèmes de la police ni à d’autres systèmes publics à accès restreint.",
    "Confidentialité par défaut, avec accord de confidentialité (NDA) sur demande et vérification des conflits d’intérêts avant chaque mission.",
    "Renseignement factuel, pas de conseil juridique. Lorsqu’un avis juridique est nécessaire, je travaille avec un avocat habilité.",
-   "Données personnelles traitées conformément à la LGPD brésilienne et au RGPD de l’UE.",
+   "Données personnelles traitées conformément à la loi brésilienne sur la protection des données (LGPD) et, le cas échéant, au RGPD de l’UE.",
    "Toutes les missions sont menées dans le respect de la législation en vigueur et des normes professionnelles applicables."
   ],
   "firmsTitle": "Pour les cabinets d’enquête",
@@ -352,7 +352,7 @@
   "tiers": [
    [
     "Contrôle d’intégrité",
-    "Société et actionnariat, bénéficiaires effectifs, listes de sanctions et PPE, litiges et presse négative en portugais.",
+    "Société et actionnariat, bénéficiaires effectifs, listes de sanctions et de PPE, litiges et presse négative en portugais.",
     "Délai convenu lors du cadrage"
    ],
    [
@@ -387,7 +387,7 @@
   "cardItems": [
    "Eigentümer und wirtschaftlich Berechtigte",
    "Verbundene Parteien und Unternehmensverflechtungen",
-   "Rechtsstreitigkeiten, Sanktionen und PEP-Prüfung",
+   "Rechtsstreitigkeiten, Sanktionen und Prüfung politisch exponierter Personen (PEP)",
    "Marktruf und negative Presse auf Portugiesisch",
    "Überprüfung vor Ort, falls erforderlich"
   ],
@@ -435,10 +435,10 @@
   "aboutLine": "Sie sprechen vom ersten Gespräch bis zum Abschlussbericht direkt mit der Person, die Ihren Fall bearbeitet.",
   "limitsTitle": "Quellen und Grenzen",
   "limits": [
-   "Ich arbeite ausschließlich mit rechtmäßigen Quellen, vor allem offenen Quellen und öffentlichen brasilianischen Registern (Immobilien, Unternehmen, Personenstand und Schulden), bei Bedarf mit Prüfungen vor Ort. Kein Zugriff auf polizeiliche oder andere geschützte staatliche Systeme.",
+   "Ich arbeite ausschließlich mit rechtmäßigen Quellen, vor allem offenen Quellen und öffentlichen brasilianischen Registern (Grundbuch, Handelsregister, Personenstandsregister und Schuldnerverzeichnisse), bei Bedarf mit Prüfungen vor Ort. Kein Zugriff auf polizeiliche oder andere geschützte staatliche Systeme.",
    "Standardmäßig vertraulich, auf Wunsch mit Geheimhaltungsvereinbarung (NDA) und Prüfung auf Interessenkonflikte vor jedem Auftrag.",
    "Faktenbasierte Recherche, keine Rechtsberatung. Wenn ein Rechtsgutachten nötig ist, arbeite ich mit zugelassenen Anwälten zusammen.",
-   "Personenbezogene Daten werden gemäß der brasilianischen LGPD und der EU-DSGVO verarbeitet.",
+   "Personenbezogene Daten werden gemäß dem brasilianischen Datenschutzgesetz (LGPD) und, soweit anwendbar, der EU-DSGVO verarbeitet.",
    "Alle Tätigkeiten werden in Übereinstimmung mit den geltenden Gesetzen und beruflichen Standards durchgeführt."
   ],
   "firmsTitle": "Für Ermittlungsbüros",
