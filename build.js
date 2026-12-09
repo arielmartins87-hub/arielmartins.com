@@ -515,6 +515,7 @@ ${g.proof.map(p => `  <div><b class="serif">${esc(p[0])}</b><span>${esc(p[1])}</
 ${g.tiers.map((t, i) => `    <article class="tier"><span class="why-n">0${i + 1}</span><h3 class="serif">${esc(t[0])}</h3><p>${esc(t[1])}</p><div class="tier-time">${esc(t[2])}</div></article>`).join('\n')}
   </div>
   <p class="tiers-note">${esc(g.tiersNote)}</p>
+  <p class="tiers-note"><a class="about-link" href="/sample-due-diligence-report.pdf" target="_blank" rel="noopener">${esc(g.sampleLabel)} →</a></p>
 </section>
 
 <section class="block">
@@ -843,7 +844,7 @@ fs.writeFileSync(path.join(OUT, 'robots.txt'),
 
 fs.mkdirSync(path.join(OUT, 'fonts'), { recursive: true });
 for (const ff of fs.readdirSync('fonts').filter(x => x.endsWith('.woff2'))) fs.copyFileSync(path.join('fonts', ff), path.join(OUT, 'fonts', ff));
-for (const asset of ['og-image.png', 'favicon.png', 'favicon.ico', 'google4a21d1780b580084.html'].concat(HAS_PORTRAIT ? [PORTRAIT] : [])) {
+for (const asset of ['og-image.png', 'favicon.png', 'favicon.ico', 'google4a21d1780b580084.html', 'sample-due-diligence-report.pdf'].concat(HAS_PORTRAIT ? [PORTRAIT] : [])) {
   fs.copyFileSync(asset, path.join(OUT, asset));
 }
 

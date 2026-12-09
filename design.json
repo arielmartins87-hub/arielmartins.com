@@ -62,8 +62,7 @@
    "I work only from lawful sources, mainly open sources and Brazilian public registries (land, company, civil-registry and unpaid-debt records), with on-site checks when needed.",
    "Confidential by default, with an NDA on request and a conflict-of-interest check before every engagement.",
    "Factual intelligence, not legal advice. When a legal opinion is needed, I work alongside licensed counsel.",
-   "Personal data handled in line with Brazil’s data protection law (LGPD) and, where it applies, the data protection law of your country.",
-   "All work is conducted in accordance with applicable laws and professional standards."
+   "Personal data handled in line with Brazil’s data protection law (LGPD) and, where it applies, the data protection law of your country."
   ],
   "firmsTitle": "For investigation firms",
   "firmsText": "Local support in Brazil for international investigation and compliance firms: registry and court research, discreet inquiries and field verification in any state, delivered in English in your report format, under your brand and without contacting your client.",
@@ -85,6 +84,7 @@
    ]
   ],
   "tiersNote": "Fixed quote after the scoping call. Turnaround depends on scope and source availability; urgent requests by arrangement.",
+  "sampleLabel": "See an illustrative sample report (PDF)",
   "ui": {
    "skip": "Skip to content",
    "sections": "Page sections",
@@ -156,8 +156,7 @@
    "Trabalho apenas com fontes lícitas, sobretudo fontes abertas e registros públicos brasileiros (imóveis, empresas, registro civil e protestos), com verificação presencial quando necessário.",
    "Confidencialidade por padrão, com acordo de confidencialidade (NDA) quando solicitado e checagem de conflito de interesses antes de cada trabalho.",
    "Inteligência factual, não consultoria jurídica. Quando é preciso um parecer jurídico, trabalho em parceria com advogados habilitados.",
-   "Dados pessoais tratados conforme a LGPD e, quando aplicável, a lei de proteção de dados do seu país.",
-   "Todo o trabalho é realizado em conformidade com as leis e normas profissionais aplicáveis."
+   "Dados pessoais tratados conforme a LGPD e, quando aplicável, a lei de proteção de dados do seu país."
   ],
   "firmsTitle": "Para empresas de investigação",
   "firmsText": "Apoio local no Brasil para empresas internacionais de investigação e compliance: pesquisa em registros e tribunais, apurações discretas e verificação de campo em qualquer estado, com entrega em inglês no seu formato de relatório, sob a sua marca e sem contato com o seu cliente.",
@@ -179,6 +178,7 @@
    ]
   ],
   "tiersNote": "Orçamento fechado após a conversa de escopo. O prazo depende do escopo e da disponibilidade das fontes; pedidos urgentes mediante combinação.",
+  "sampleLabel": "Veja um relatório-amostra ilustrativo (PDF, em inglês)",
   "ui": {
    "skip": "Ir para o conteúdo",
    "sections": "Seções da página",
@@ -250,8 +250,7 @@
    "Trabajo solo con fuentes lícitas, principalmente fuentes abiertas y registros públicos brasileños (inmuebles, sociedades, registro civil e impagos), con verificación in situ cuando hace falta.",
    "Confidencialidad por defecto, con acuerdo de confidencialidad (NDA) a solicitud y verificación de conflictos de intereses antes de cada encargo.",
    "Inteligencia factual, no asesoramiento jurídico. Cuando se requiere un dictamen jurídico, colaboro con abogados habilitados.",
-   "Datos personales tratados conforme a la ley brasileña de protección de datos (LGPD) y, cuando corresponda, a la ley de protección de datos de su país.",
-   "Todo el trabajo se lleva a cabo de conformidad con la legislación aplicable y las normas profesionales."
+   "Datos personales tratados conforme a la ley brasileña de protección de datos (LGPD) y, cuando corresponda, a la ley de protección de datos de su país."
   ],
   "firmsTitle": "Para empresas de investigación",
   "firmsText": "Apoyo local en Brasil para empresas internacionales de investigación y cumplimiento: búsqueda en registros y tribunales, indagaciones discretas y verificación sobre el terreno en cualquier estado, con entrega en inglés en su formato de informe, bajo su marca y sin contactar a su cliente.",
@@ -273,6 +272,7 @@
    ]
   ],
   "tiersNote": "Presupuesto cerrado tras la llamada de alcance. El plazo depende del alcance y de la disponibilidad de las fuentes; solicitudes urgentes previo acuerdo.",
+  "sampleLabel": "Vea un informe de muestra ilustrativo (PDF, en inglés)",
   "ui": {
    "skip": "Ir al contenido",
    "sections": "Secciones de la página",
@@ -344,8 +344,7 @@
    "Je travaille uniquement avec des sources licites, surtout des sources ouvertes et des registres publics brésiliens (foncier, sociétés, état civil et impayés), avec vérification sur place si nécessaire.",
    "Confidentialité par défaut, avec accord de confidentialité (NDA) sur demande et vérification des conflits d’intérêts avant chaque mission.",
    "Renseignement factuel, pas de conseil juridique. Lorsqu’un avis juridique est nécessaire, je travaille avec un avocat habilité.",
-   "Données personnelles traitées conformément à la loi brésilienne sur la protection des données (LGPD) et, le cas échéant, à la loi de protection des données de votre pays.",
-   "Toutes les missions sont menées dans le respect de la législation en vigueur et des normes professionnelles applicables."
+   "Données personnelles traitées conformément à la loi brésilienne sur la protection des données (LGPD) et, le cas échéant, à la loi de protection des données de votre pays."
   ],
   "firmsTitle": "Pour les cabinets d’enquête",
   "firmsText": "Appui local au Brésil pour les cabinets internationaux d’enquête et de conformité : recherches dans les registres et les tribunaux, vérifications discrètes et missions de terrain dans tous les États, livrées en anglais selon votre format de rapport, sous votre marque et sans contact avec votre client.",
@@ -367,6 +366,7 @@
    ]
   ],
   "tiersNote": "Devis forfaitaire après l'entretien de cadrage. Les délais dépendent du périmètre et de la disponibilité des sources ; demandes urgentes sur accord.",
+  "sampleLabel": "Voir un exemple de rapport illustratif (PDF, en anglais)",
   "ui": {
    "skip": "Aller au contenu",
    "sections": "Sections de la page",
@@ -438,8 +438,7 @@
    "Ich arbeite ausschließlich mit rechtmäßigen Quellen, vor allem offenen Quellen und öffentlichen brasilianischen Registern (Grundbuch, Handelsregister, Personenstandsregister und Schuldnerverzeichnisse), bei Bedarf mit Prüfungen vor Ort.",
    "Standardmäßig vertraulich, auf Wunsch mit Geheimhaltungsvereinbarung (NDA) und Prüfung auf Interessenkonflikte vor jedem Auftrag.",
    "Faktenbasierte Recherche, keine Rechtsberatung. Wenn ein Rechtsgutachten nötig ist, arbeite ich mit zugelassenen Anwälten zusammen.",
-   "Personenbezogene Daten werden gemäß dem brasilianischen Datenschutzgesetz (LGPD) und, soweit anwendbar, dem Datenschutzrecht Ihres Landes verarbeitet.",
-   "Alle Tätigkeiten werden in Übereinstimmung mit den geltenden Gesetzen und beruflichen Standards durchgeführt."
+   "Personenbezogene Daten werden gemäß dem brasilianischen Datenschutzgesetz (LGPD) und, soweit anwendbar, dem Datenschutzrecht Ihres Landes verarbeitet."
   ],
   "firmsTitle": "Für Ermittlungsbüros",
   "firmsText": "Lokale Unterstützung in Brasilien für internationale Ermittlungs- und Compliance-Firmen: Register- und Gerichtsrecherchen, diskrete Nachforschungen und Vor-Ort-Überprüfungen in jedem Bundesstaat, geliefert auf Englisch in Ihrem Berichtsformat, unter Ihrer Marke und ohne Kontakt zu Ihrem Kunden.",
@@ -461,6 +460,7 @@
    ]
   ],
   "tiersNote": "Festpreisangebot nach dem Erstgespräch. Die Bearbeitungszeit hängt vom Umfang und der Verfügbarkeit der Quellen ab; Eilaufträge nach Absprache.",
+  "sampleLabel": "Beispielbericht ansehen (PDF, auf Englisch)",
   "ui": {
    "skip": "Zum Inhalt springen",
    "sections": "Seitenabschnitte",
