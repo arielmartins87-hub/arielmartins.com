@@ -335,7 +335,7 @@ function casesSection(lang) {
 <section class="cases" id="cases">
   <div class="cases-inner">
     <div class="cases-head">
-      <h2 class="serif">${esc(d.casesTitle)}</h2>
+      <h2 class="sec-title serif">${esc(d.casesTitle)}</h2>
       <p>${esc(d.casesSubtitle)}</p>
     </div>
     <div class="cases-grid">
@@ -500,6 +500,7 @@ ${designCss}
 ${g.cardItems.map(t => `      <li>${esc(t)}</li>`).join('\n')}
     </ol>
     <div class="scope-foot">${esc(g.cardFoot)}</div>
+    <a class="scope-sample" href="/sample-due-diligence-report.pdf" target="_blank" rel="noopener">${esc(g.sampleLabel)} →</a>
   </aside>
 </section>
 
@@ -509,24 +510,24 @@ ${g.proof.map(p => `  <div><b class="serif">${esc(p[0])}</b><span>${esc(p[1])}</
 
 <div class="paper paper-wrap">
 <section class="block" id="services">
-  <h2 class="eyebrow">${esc(g.whatTitle)}</h2>
+  <h2 class="sec-title serif">${esc(g.whatTitle)}</h2>
   <p class="what2">${esc(d.whatIdo)}</p>
   <div class="tiers">
 ${g.tiers.map((t, i) => `    <article class="tier"><span class="why-n">0${i + 1}</span><h3 class="serif">${esc(t[0])}</h3><p>${esc(t[1])}</p><div class="tier-time">${esc(t[2])}</div></article>`).join('\n')}
   </div>
   <p class="tiers-note">${esc(g.tiersNote)}</p>
-  <p class="tiers-note"><a class="about-link" href="/sample-due-diligence-report.pdf" target="_blank" rel="noopener">${esc(g.sampleLabel)} →</a></p>
+  <p class="sample-row"><a class="sample-link" href="/sample-due-diligence-report.pdf" target="_blank" rel="noopener">${esc(g.sampleLabel)} →</a></p>
 </section>
 
 <section class="block">
-  <h2 class="eyebrow">${esc(g.whyTitle)}</h2>
+  <h2 class="sec-title serif">${esc(g.whyTitle)}</h2>
   <div class="why-grid">
 ${d.diffs.map((item, i) => `    <div class="why"><span class="why-n">0${i + 1}</span><div class="t">${esc(item.t)}</div><div class="b">${esc(item.b)}</div></div>`).join('\n')}
   </div>
 </section>
 
 <section class="block" id="process">
-  <h2 class="eyebrow">${esc(g.processTitle)}</h2>
+  <h2 class="sec-title serif">${esc(g.processTitle)}</h2>
   <ol class="steps2">
 ${g.steps.map((st, i) => `    <li><span class="step-n">0${i + 1}</span><b>${esc(st[0])}</b><span>${esc(st[1])}</span></li>`).join('\n')}
   </ol>
@@ -534,7 +535,7 @@ ${g.steps.map((st, i) => `    <li><span class="step-n">0${i + 1}</span><b>${esc(
 <section class="block">
   <div class="two-col">
     <div>
-      <h2 class="eyebrow">${esc(g.limitsTitle)}</h2>
+      <h2 class="sec-title serif">${esc(g.limitsTitle)}</h2>
       <ul class="limits">
 ${g.limits.map(t => `        <li>${esc(t)}</li>`).join('\n')}
       </ul>
@@ -560,13 +561,20 @@ ${casesSection(lang)}
 </section>
 
 <section class="contact-section" id="contact">
-  <div class="contact-card">
-    <h2 class="serif">${esc(d.contactLabel)}</h2>
+  <div class="contact-intro">
+    <h2 class="sec-title serif">${esc(d.contactLabel)}</h2>
     <p class="lead">${esc(f.lead)}</p>
+    <ul class="contact-direct">
+      <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
+      <li><a href="${LINKEDIN_URL}" target="_blank" rel="noopener">LinkedIn →</a></li>
+    </ul>
+  </div>
+  <div class="contact-card">
     <form name="contact-${lang}" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/${f.thanksPath}">
       <input type="hidden" name="form-name" value="contact-${lang}">
       <input type="hidden" name="lang" value="${lang}">
       <p class="hp" aria-hidden="true"><label>${esc(g.ui.hp)} <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="field-row">
       <div class="field">
         <label for="f-name">${esc(f.name)}</label>
         <input id="f-name" type="text" name="name" autocomplete="name" required>
@@ -574,6 +582,7 @@ ${casesSection(lang)}
       <div class="field">
         <label for="f-company">${esc(f.company)}</label>
         <input id="f-company" type="text" name="company" autocomplete="organization">
+      </div>
       </div>
       <div class="field">
         <label for="f-email">${esc(f.email)}</label>
