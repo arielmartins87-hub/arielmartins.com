@@ -28,3 +28,7 @@ O ID do GA4 está no topo de `build.js` (ou na variável de ambiente `GA4_ID`). 
 
 Para desfazer uma publicação: no painel do Netlify, em Deploys, escolher um deploy anterior
 e clicar em "Publish deploy", ou reverter o commit aqui.
+
+## Acesso e publicação (17/12/2026)
+
+O repositório é público: no plano grátis do Netlify, repositório privado só publica alterações de um único contribuidor vinculado à conta. O dono é `arielmartins87-hub`, e há um colaborador com acesso de escrita. Não guardar senhas, chaves nem dados pessoais aqui: tudo neste repositório fica visível.
